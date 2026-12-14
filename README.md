@@ -441,7 +441,7 @@ All findings describe the **12-month window 1 Dec 2010 – 30 Nov 2011** and are
 
 | | |
 |---|---|
-| **Supervisor** | _[Insert supervisor name]_ |
+| **Supervisor** | _[Prof. Ghada Elkhayat]_ |
 | **Institution** | Faculty of Commerce, Management Information Systems (MIS) Department |
 | **Course** | Business Intelligence & Data Mining (BIDM) |
 
