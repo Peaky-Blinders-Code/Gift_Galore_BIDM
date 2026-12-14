@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎁 GiftLens
+# 🎁 Gift Galore
 
 ### A Business Intelligence & Data Mining Framework for Retention, Revenue Leakage and Market Concentration
 
