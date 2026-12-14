@@ -436,7 +436,7 @@ All findings describe the **12-month window 1 Dec 2010 – 30 Nov 2011** and are
 | 7 | Yousef Mostafa Mahmoud Ibrahim |
 | 8 | Menna Allah Ashraf Ahmed Mohamed Hassan |
 | 9 | Aliaa Mohamed Ali Hamed |
-| 10 | Mohamed Saad Ebady Hamed |
+| 10 | Mohamed Saad Abady Hamed |
 | 11 | Malek Osama Mohamed Mahmoud |
 
 | | |
