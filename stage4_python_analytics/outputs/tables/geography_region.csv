@@ -1,0 +1,15 @@
+﻿Region,Continent,MarketScope,TransactionInvoices,NetRevenueGBP,CustomerKeysIncludingSentinel
+United Kingdom,Europe,Domestic (UK),20068,7883043.82,3909
+Western Europe,Europe,International,1633,1009241.73,259
+Oceania,Oceania,International,67,136922.5,9
+Southern Europe,Europe,International,224,109802.45,75
+Northern Europe,Europe,International,140,105584.01,39
+East Asia,Asia,International,32,45269.96,9
+Middle East,Asia,International,18,12140.2,11
+Southeast Asia,Asia,International,4,9120.39,1
+Eastern Europe,Europe,International,28,7524.86,7
+Unspecified,Unspecified,Unspecified,13,4740.94,5
+North America,North America,International,9,4231.08,7
+European Community Group,Europe,International,4,1150.75,1
+South America,South America,International,1,1143.6,1
+Southern Africa,Africa,International,1,1002.31,1

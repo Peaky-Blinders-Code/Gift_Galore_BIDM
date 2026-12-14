@@ -1,0 +1,5 @@
+﻿analysis,rules,positive_confidence_improvement,improvement_at_least_10pp,improvement_at_least_20pp,median_improvement_pp,mean_improvement_pp,positive_conditional_enrichment_over_1,conditional_enrichment_at_least_1_5,median_conditional_pair_enrichment,mean_conditional_pair_enrichment
+all_primary_1pct_2_to_1,786,774.0,419.0,22.0,10.437880235291487,10.479321539667284,,,,
+stable_strong_all_four_1pct_2_to_1,148,148.0,100.0,12.0,12.143456713314404,12.183945978545767,,,,
+all_primary_1pct_1_to_2,786,,,,,,780.0,168.0,1.3168749296220872,1.4457846355043664
+stable_strong_all_four_1pct_1_to_2,8,,,,,,8.0,0.0,1.035965046538546,1.0434050302135978

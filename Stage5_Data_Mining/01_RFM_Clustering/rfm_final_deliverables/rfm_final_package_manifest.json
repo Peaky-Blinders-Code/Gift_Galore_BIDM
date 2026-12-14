@@ -1,0 +1,39 @@
+{
+  "project": "Gift Galore - Stage 5 RFM Clustering",
+  "created_at_utc": "2026-12-07T22:39:52.853639+00:00",
+  "status": "Selected based on comparative experiments and internal clustering metrics",
+  "model": {
+    "algorithm": "KMeans",
+    "population": "all_purchases",
+    "candidate": "candidate_A_core_rfm",
+    "scaler": "standard",
+    "clusters": 3,
+    "features": [
+      "RecencyDays",
+      "FrequencyInvoices_log1p",
+      "MonetaryNetGBP_signed_log1p"
+    ]
+  },
+  "customer_count": 4293,
+  "cluster_counts": {
+    "0": 2052,
+    "1": 1234,
+    "2": 1007
+  },
+  "partition_counts": {
+    "train": 3434,
+    "validation": 859
+  },
+  "reproducibility": {
+    "matches": 4293,
+    "mismatches": 0,
+    "pass": true
+  },
+  "software": {
+    "python": "3.14.5",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "scikit_learn": "1.9.1"
+  },
+  "validation_scope": "Same-dataset consistency check; not independent external validation"
+}

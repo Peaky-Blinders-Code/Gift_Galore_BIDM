@@ -1,0 +1,8 @@
+check,result,value
+expected_row_count,PASS,4293
+unique_customer_key,PASS,4293
+missing_cells,PASS,0
+reference_date,PASS,2011-12-01
+recency_date_arithmetic,PASS,all rows
+market_share_sums,PASS,all rows within 0.02 pp
+negative_net_monetary_retained,INFO,2

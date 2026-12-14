@@ -1,0 +1,14 @@
+field,mismatches,max_absolute_difference,result
+RecencyDays,0,0.0,PASS
+FrequencyInvoices,0,0.0,PASS
+MonetaryNetGBP,0,1.8189894035458565e-12,PASS
+GrossSalesGBP,0,1.8189894035458565e-12,PASS
+CancellationAbsGBP,0,9.094947017729282e-13,PASS
+CancellationInvoices,0,0.0,PASS
+CancellationInvoiceRatePct,0,0.0,PASS
+CustomerAOV_GBP,0,1.1823431123048067e-11,PASS
+MeanBasketSKUs,0,0.0,PASS
+MedianBasketSKUs,0,0.0,PASS
+CategoryBreadth,0,0.0,PASS
+ActiveMonths,0,0.0,PASS
+ValidSalesUnits,0,0.0,PASS

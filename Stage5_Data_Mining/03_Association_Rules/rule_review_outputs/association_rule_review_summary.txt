@@ -1,0 +1,28 @@
+NOTE - SUPERSEDED: the stability counts below (e.g. 243) count rules PRESENT in all four populations.
+The final threshold-based audit requires rules to PASS the thresholds in all four populations
+(242 strict pairwise rules at 1% support). Use final_rule_selection_outputs/final_association_selection_report.txt.
+GIFT GALORE - ASSOCIATION RULE REVIEW
+============================================================
+
+PRIMARY REPORTING SUPPORT: 1.0%
+CONSERVATIVE CHECK: 1.5%
+EXPLORATORY SUPPORT: 0.5%
+
+Primary directed rules: 1,780
+Strict candidates at 1%: 244
+Strict rules present in all four populations: 243
+Strong stable candidates at 1%: 56
+Unique product pairs in strong shortlist: 40
+Strict stable candidates at 1.5%: 101
+
+STRONG CANDIDATE FILTER:
+Confidence >= 0.70
+Lift > 5
+Support count >= 190
+Rule present in all four sensitivity populations.
+
+IMPORTANT:
+This is a transparent screening stage, not automatic
+business recommendation or proof of causality.
+Reverse directions are separate directed rules.
+Final rule selection requires business interpretation.

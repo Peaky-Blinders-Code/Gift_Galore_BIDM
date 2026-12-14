@@ -1,0 +1,425 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "RFM output schema",
+      "status": "PASS",
+      "actual": [
+        "CustomerKey",
+        "ReferenceDate",
+        "LastValidPurchaseDate",
+        "RecencyDays",
+        "FrequencyInvoices",
+        "MonetaryNetGBP",
+        "GrossSalesGBP",
+        "CancellationAbsGBP",
+        "CancellationInvoices",
+        "CancellationInvoiceRatePct",
+        "CustomerAOV_GBP",
+        "MeanBasketSKUs",
+        "MedianBasketSKUs",
+        "CategoryBreadth",
+        "ActiveMonths",
+        "ValidSalesUnits",
+        "DomesticInvoiceSharePct",
+        "InternationalInvoiceSharePct",
+        "UnspecifiedInvoiceSharePct",
+        "TradeMedianInvoiceUnits",
+        "TradeMedianBasketSKUs",
+        "TradeIntensityScore",
+        "TradeStyleProxy",
+        "TradeProxyRuleVersion"
+      ],
+      "expected": [
+        "CustomerKey",
+        "ReferenceDate",
+        "LastValidPurchaseDate",
+        "RecencyDays",
+        "FrequencyInvoices",
+        "MonetaryNetGBP",
+        "GrossSalesGBP",
+        "CancellationAbsGBP",
+        "CancellationInvoices",
+        "CancellationInvoiceRatePct",
+        "CustomerAOV_GBP",
+        "MeanBasketSKUs",
+        "MedianBasketSKUs",
+        "CategoryBreadth",
+        "ActiveMonths",
+        "ValidSalesUnits",
+        "DomesticInvoiceSharePct",
+        "InternationalInvoiceSharePct",
+        "UnspecifiedInvoiceSharePct",
+        "TradeMedianInvoiceUnits",
+        "TradeMedianBasketSKUs",
+        "TradeIntensityScore",
+        "TradeStyleProxy",
+        "TradeProxyRuleVersion"
+      ]
+    },
+    {
+      "check": "Non-return output schema",
+      "status": "PASS",
+      "actual": [
+        "CustomerKey",
+        "FeatureStart",
+        "FeatureEnd",
+        "LabelStart",
+        "LabelEnd",
+        "FeatureCutoffDate",
+        "RecencyDaysAtCutoff",
+        "FrequencyInvoices_DecAug",
+        "GrossSalesGBP_DecAug",
+        "MonetaryNetGBP_DecAug",
+        "CancellationAbsGBP_DecAug",
+        "CancellationInvoiceRatePct_DecAug",
+        "MeanBasketSKUs_DecAug",
+        "MedianBasketSKUs_DecAug",
+        "CategoryBreadth_DecAug",
+        "ActiveMonths_DecAug",
+        "ValidSalesUnits_DecAug",
+        "DomesticInvoiceSharePct_DecAug",
+        "InternationalInvoiceSharePct_DecAug",
+        "UnspecifiedInvoiceSharePct_DecAug",
+        "MedianValidInvoiceUnits_DecAug",
+        "MedianBasketSKUs_Raw_DecAug",
+        "target_nonreturn"
+      ],
+      "expected": [
+        "CustomerKey",
+        "FeatureStart",
+        "FeatureEnd",
+        "LabelStart",
+        "LabelEnd",
+        "FeatureCutoffDate",
+        "RecencyDaysAtCutoff",
+        "FrequencyInvoices_DecAug",
+        "GrossSalesGBP_DecAug",
+        "MonetaryNetGBP_DecAug",
+        "CancellationAbsGBP_DecAug",
+        "CancellationInvoiceRatePct_DecAug",
+        "MeanBasketSKUs_DecAug",
+        "MedianBasketSKUs_DecAug",
+        "CategoryBreadth_DecAug",
+        "ActiveMonths_DecAug",
+        "ValidSalesUnits_DecAug",
+        "DomesticInvoiceSharePct_DecAug",
+        "InternationalInvoiceSharePct_DecAug",
+        "UnspecifiedInvoiceSharePct_DecAug",
+        "MedianValidInvoiceUnits_DecAug",
+        "MedianBasketSKUs_Raw_DecAug",
+        "target_nonreturn"
+      ]
+    },
+    {
+      "check": "Basket output schema",
+      "status": "PASS",
+      "actual": [
+        "InvoiceNo",
+        "InvoiceTimestamp",
+        "YearMonth",
+        "Season",
+        "CustomerKey",
+        "IdentificationStatus",
+        "Country",
+        "Region",
+        "Continent",
+        "MarketScope",
+        "ProductKey",
+        "StockCode",
+        "Description",
+        "ProductCategory",
+        "PairQuantity",
+        "PairGrossRevenueGBP",
+        "WeightedUnitPriceGBP",
+        "PairFactLineCount",
+        "IsBulkPair"
+      ],
+      "expected": [
+        "InvoiceNo",
+        "InvoiceTimestamp",
+        "YearMonth",
+        "Season",
+        "CustomerKey",
+        "IdentificationStatus",
+        "Country",
+        "Region",
+        "Continent",
+        "MarketScope",
+        "ProductKey",
+        "StockCode",
+        "Description",
+        "ProductCategory",
+        "PairQuantity",
+        "PairGrossRevenueGBP",
+        "WeightedUnitPriceGBP",
+        "PairFactLineCount",
+        "IsBulkPair"
+      ]
+    },
+    {
+      "check": "Data dictionary has exactly one row per physical dataset column",
+      "status": "PASS",
+      "actual": {
+        "rows": 66,
+        "unique_rows": 66,
+        "uncovered_or_extra": []
+      },
+      "expected": 66
+    },
+    {
+      "check": "RFM row count and CustomerKey uniqueness",
+      "status": "PASS",
+      "actual": {
+        "rows": 4293,
+        "unique_keys": 4293
+      },
+      "expected": 4293
+    },
+    {
+      "check": "Non-return row count, unique key, and label counts",
+      "status": "PASS",
+      "actual": {
+        "rows": 3314,
+        "unique_keys": 3314,
+        "labels": {
+          "1": 1448,
+          "0": 1866
+        }
+      },
+      "expected": {
+        "rows": 3314,
+        "labels": {
+          "1": 1448,
+          "0": 1866
+        }
+      }
+    },
+    {
+      "check": "Basket row count and invoice-SKU grain",
+      "status": "PASS",
+      "actual": {
+        "rows": 492911,
+        "unique_pairs": 492911
+      },
+      "expected": 492911
+    },
+    {
+      "check": "RFM required fields present",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "non-return required fields present",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "basket required fields present",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "Non-return period metadata fixed",
+      "status": "PASS",
+      "actual": "feature period Dec-Aug; target Sep-Nov",
+      "expected": "all rows match contract"
+    },
+    {
+      "check": "RFM purchase dates in KPI window",
+      "status": "PASS",
+      "actual": "all last purchase dates and recencies in scope",
+      "expected": "2010-12-01..2011-11-30"
+    },
+    {
+      "check": "Negative net-spend dataset counts match scoped database populations",
+      "status": "PASS",
+      "actual": {
+        "all_registered_transaction_population": 30,
+        "K6_RFM": 2,
+        "DecAug_nonreturn": 4
+      },
+      "expected": {
+        "all_registered_transaction_population": 30,
+        "K6_RFM": 2,
+        "DecAug_nonreturn": 4
+      }
+    },
+    {
+      "check": "Basket invoice dates in KPI window",
+      "status": "PASS",
+      "actual": "all basket dates in scope",
+      "expected": "2010-12-01..2011-11-30"
+    },
+    {
+      "check": "Predictor allowlist excludes target/label metadata",
+      "status": "PASS",
+      "actual": [
+        "RecencyDaysAtCutoff",
+        "FrequencyInvoices_DecAug",
+        "GrossSalesGBP_DecAug",
+        "MonetaryNetGBP_DecAug",
+        "CancellationAbsGBP_DecAug",
+        "CancellationInvoiceRatePct_DecAug",
+        "MeanBasketSKUs_DecAug",
+        "MedianBasketSKUs_DecAug",
+        "CategoryBreadth_DecAug",
+        "ActiveMonths_DecAug",
+        "ValidSalesUnits_DecAug",
+        "DomesticInvoiceSharePct_DecAug",
+        "InternationalInvoiceSharePct_DecAug",
+        "UnspecifiedInvoiceSharePct_DecAug",
+        "MedianValidInvoiceUnits_DecAug",
+        "MedianBasketSKUs_Raw_DecAug"
+      ],
+      "expected": "feature columns only; no target or label dates"
+    },
+    {
+      "check": "No non-positive price or quantity in basket",
+      "status": "PASS",
+      "actual": "all pair quantities/prices > 0",
+      "expected": true
+    },
+    {
+      "check": "All 23 KPI checks reconcile",
+      "status": "PASS",
+      "actual": {
+        "rows": 23,
+        "failed": []
+      },
+      "expected": "23 PASS"
+    },
+    {
+      "check": "KPI outputs match Stage 3 CSV and ex-bulk sensitivities",
+      "status": "PASS",
+      "actual": {
+        "rows": 23,
+        "failed": []
+      },
+      "expected": "23 PASS"
+    },
+    {
+      "check": "Registered/unidentified invoice summaries use distinct invoice counts",
+      "status": "PASS",
+      "actual": {
+        "valid_invoices": 18957,
+        "cancellation_invoices": 3285
+      },
+      "expected": {
+        "valid_invoices": 18957,
+        "cancellation_invoices": 3285
+      }
+    },
+    {
+      "check": "Stages 1-3 protected files unchanged",
+      "status": "PASS",
+      "actual": [],
+      "expected": "no files changed"
+    },
+    {
+      "check": "Stage 2/Stage 3 database files unchanged",
+      "status": "PASS",
+      "actual": {
+        "Stage2_ETL_&Warehouse/gift_galore_dw.db": "29a6844b446c16b5412aad07bcdbf23a8d2881639a06a6b2d59c693920b28b88",
+        "stage3_olap_output/gift_galore_dw.db": "29a6844b446c16b5412aad07bcdbf23a8d2881639a06a6b2d59c693920b28b88"
+      },
+      "expected": {
+        "Stage2_ETL_&Warehouse/gift_galore_dw.db": "29a6844b446c16b5412aad07bcdbf23a8d2881639a06a6b2d59c693920b28b88",
+        "stage3_olap_output/gift_galore_dw.db": "29a6844b446c16b5412aad07bcdbf23a8d2881639a06a6b2d59c693920b28b88"
+      }
+    },
+    {
+      "check": "Stage 2/Stage 3 database copies identical",
+      "status": "PASS",
+      "actual": {
+        "Stage2_ETL_&Warehouse/gift_galore_dw.db": "29a6844b446c16b5412aad07bcdbf23a8d2881639a06a6b2d59c693920b28b88",
+        "stage3_olap_output/gift_galore_dw.db": "29a6844b446c16b5412aad07bcdbf23a8d2881639a06a6b2d59c693920b28b88"
+      },
+      "expected": "identical SHA-256"
+    }
+  ],
+  "counts": {
+    "rfm_rows": 4293,
+    "nonreturn_rows": 3314,
+    "nonreturn_labels": {
+      "1": 1448,
+      "0": 1866
+    },
+    "basket_pairs": 492911,
+    "rfm_headers": [
+      "CustomerKey",
+      "ReferenceDate",
+      "LastValidPurchaseDate",
+      "RecencyDays",
+      "FrequencyInvoices",
+      "MonetaryNetGBP",
+      "GrossSalesGBP",
+      "CancellationAbsGBP",
+      "CancellationInvoices",
+      "CancellationInvoiceRatePct",
+      "CustomerAOV_GBP",
+      "MeanBasketSKUs",
+      "MedianBasketSKUs",
+      "CategoryBreadth",
+      "ActiveMonths",
+      "ValidSalesUnits",
+      "DomesticInvoiceSharePct",
+      "InternationalInvoiceSharePct",
+      "UnspecifiedInvoiceSharePct",
+      "TradeMedianInvoiceUnits",
+      "TradeMedianBasketSKUs",
+      "TradeIntensityScore",
+      "TradeStyleProxy",
+      "TradeProxyRuleVersion"
+    ],
+    "nonreturn_headers": [
+      "CustomerKey",
+      "FeatureStart",
+      "FeatureEnd",
+      "LabelStart",
+      "LabelEnd",
+      "FeatureCutoffDate",
+      "RecencyDaysAtCutoff",
+      "FrequencyInvoices_DecAug",
+      "GrossSalesGBP_DecAug",
+      "MonetaryNetGBP_DecAug",
+      "CancellationAbsGBP_DecAug",
+      "CancellationInvoiceRatePct_DecAug",
+      "MeanBasketSKUs_DecAug",
+      "MedianBasketSKUs_DecAug",
+      "CategoryBreadth_DecAug",
+      "ActiveMonths_DecAug",
+      "ValidSalesUnits_DecAug",
+      "DomesticInvoiceSharePct_DecAug",
+      "InternationalInvoiceSharePct_DecAug",
+      "UnspecifiedInvoiceSharePct_DecAug",
+      "MedianValidInvoiceUnits_DecAug",
+      "MedianBasketSKUs_Raw_DecAug",
+      "target_nonreturn"
+    ],
+    "basket_headers": [
+      "InvoiceNo",
+      "InvoiceTimestamp",
+      "YearMonth",
+      "Season",
+      "CustomerKey",
+      "IdentificationStatus",
+      "Country",
+      "Region",
+      "Continent",
+      "MarketScope",
+      "ProductKey",
+      "StockCode",
+      "Description",
+      "ProductCategory",
+      "PairQuantity",
+      "PairGrossRevenueGBP",
+      "WeightedUnitPriceGBP",
+      "PairFactLineCount",
+      "IsBulkPair"
+    ]
+  }
+}

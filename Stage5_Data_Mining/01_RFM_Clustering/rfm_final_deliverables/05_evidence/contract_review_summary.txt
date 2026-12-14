@@ -1,0 +1,10 @@
+GIFT GALORE - STAGE 5 RFM CONTRACT REVIEW
+Stage 4 default customers: 4293
+Customers with non-bulk valid purchases: 4292
+Customers without non-bulk valid purchases: 1
+Default fields reconciled: 13/13
+Default RFM includes all valid purchases.
+Ex-bulk sensitivity filters Is_Bulk_Pair=1 from valid sales and cancellation measures.
+Customers without a non-bulk valid purchase are listed separately.
+Raw values are retained; transformed columns are diagnostic candidates.
+No winsorization or negative MonetaryNetGBP deletion was applied.

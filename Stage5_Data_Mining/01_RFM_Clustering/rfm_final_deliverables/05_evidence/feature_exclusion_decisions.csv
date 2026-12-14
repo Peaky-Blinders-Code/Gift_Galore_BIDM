@@ -1,0 +1,9 @@
+excluded_column,reason
+CustomerKey,Join key only; never a predictor.
+GrossSalesGBP,Overlaps strongly with MonetaryNetGBP (Spearman about 0.993).
+ActiveMonths,Overlaps strongly with FrequencyInvoices (Spearman about 0.962).
+MedianBasketSKUs / TradeMedianBasketSKUs,Overlaps strongly with MeanBasketSKUs (Spearman about 0.978).
+TradeIntensityScore / TradeStyleProxy,"Descriptive behavioural proxies, not ground-truth customer types."
+Market-scope share percentages,Kept for post-cluster profiling; domestic/international shares are near-duplicates.
+Cancellation measures,Kept for post-cluster profiling so the initial segmentation focuses on RFM/purchase behaviour.
+CustomerAOV_GBP / ValidSalesUnits / TradeMedianInvoiceUnits,Reserved for profiling and sensitivity analysis due to overlap or strong skew.

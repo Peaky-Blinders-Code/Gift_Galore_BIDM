@@ -1,0 +1,4 @@
+﻿Population,Eligible_N,Negative_Net_Spend_N,Filters
+All registered customers with any in-window merchandise Valid Sale or Cancellation activity,4321,30,"Is_In_Window=1; Is_Merchandise=1; TransactionType IN (Valid Sale, Cancellation); CustomerKey<>-1; no valid-purchase eligibility requirement"
+K6 / customer_rfm.csv eligible registered buyers,4293,2,Same full-window merchandise signed net spend; additionally at least one in-window merchandise Valid Sale invoice; 1 Dec 2010–30 Nov 2011
+Dec–Aug eligible non-return cohort feature population,3314,4,At least one Dec–Aug in-window merchandise Valid Sale; signed merchandise Valid Sale + Cancellation spend from 1 Dec 2010 through 31 Aug 2011 only

@@ -1,0 +1,5 @@
+﻿population,excluded_invoices,transaction_count,invoice_sku_pairs,unique_products,mean_basket_size,median_basket_size,p90_basket_size,p95_basket_size,p99_basket_size,maximum_basket_size,unidentified_invoices,timestamp_variance_invoices
+primary_all,0,18957,492911,3796,26.001529777918446,15.0,52.0,75.0,216.0,1106,1331,42
+excluding_bulk,1,18956,492910,3796,26.00284870225786,15.0,52.0,75.0,216.0,1106,1331,42
+excluding_largest_basket,1,18956,491805,3794,25.944555813462756,15.0,52.0,75.0,215.45000000000073,703,1330,42
+excluding_bulk_and_largest,2,18955,491804,3794,25.94587180163545,15.0,52.0,75.0,215.45999999999913,703,1330,42

@@ -1,0 +1,3 @@
+CustomerKey,TransactionType,fact_rows,invoices,signed_line_total_gbp
+1,Cancellation,1,1,-77183.6
+1,Valid Sale,1,1,77183.6

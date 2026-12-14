@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620">
+<rect width="100%" height="100%" fill="white"/>
+<text x="550.0" y="42" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold">Monthly net merchandise revenue</text>
+<polyline fill="none" stroke="#2878a5" stroke-width="4" points="80.0,277.2 169.5,328.7 259.1,351.5 348.6,299.8 438.2,356.5 527.7,285.0 617.3,287.0 706.8,300.6 796.4,293.5 885.9,204.5 975.5,190.0 1065.0,85.0"/>
+<circle cx="80.0" cy="277.2074414052189" r="5" fill="#2878a5"/><text x="80.0" y="550" transform="rotate(-40 80.0 550)" font-family="Arial" font-size="12">2010-12</text>
+<circle cx="169.54545454545456" cy="328.70012830134647" r="5" fill="#2878a5"/><text x="169.54545454545456" y="550" transform="rotate(-40 169.54545454545456 550)" font-family="Arial" font-size="12">2011-01</text>
+<circle cx="259.0909090909091" cy="351.5084001008069" r="5" fill="#2878a5"/><text x="259.0909090909091" y="550" transform="rotate(-40 259.0909090909091 550)" font-family="Arial" font-size="12">2011-02</text>
+<circle cx="348.6363636363636" cy="299.8348491716077" r="5" fill="#2878a5"/><text x="348.6363636363636" y="550" transform="rotate(-40 348.6363636363636 550)" font-family="Arial" font-size="12">2011-03</text>
+<circle cx="438.1818181818182" cy="356.5079583033447" r="5" fill="#2878a5"/><text x="438.1818181818182" y="550" transform="rotate(-40 438.1818181818182 550)" font-family="Arial" font-size="12">2011-04</text>
+<circle cx="527.7272727272727" cy="284.9889271751995" r="5" fill="#2878a5"/><text x="527.7272727272727" y="550" transform="rotate(-40 527.7272727272727 550)" font-family="Arial" font-size="12">2011-05</text>
+<circle cx="617.2727272727273" cy="287.0458242558144" r="5" fill="#2878a5"/><text x="617.2727272727273" y="550" transform="rotate(-40 617.2727272727273 550)" font-family="Arial" font-size="12">2011-06</text>
+<circle cx="706.8181818181819" cy="300.5579979025517" r="5" fill="#2878a5"/><text x="706.8181818181819" y="550" transform="rotate(-40 706.8181818181819 550)" font-family="Arial" font-size="12">2011-07</text>
+<circle cx="796.3636363636364" cy="293.5257325194618" r="5" fill="#2878a5"/><text x="796.3636363636364" y="550" transform="rotate(-40 796.3636363636364 550)" font-family="Arial" font-size="12">2011-08</text>
+<circle cx="885.9090909090909" cy="204.45122042397225" r="5" fill="#2878a5"/><text x="885.9090909090909" y="550" transform="rotate(-40 885.9090909090909 550)" font-family="Arial" font-size="12">2011-09</text>
+<circle cx="975.4545454545455" cy="189.982821751492" r="5" fill="#2878a5"/><text x="975.4545454545455" y="550" transform="rotate(-40 975.4545454545455 550)" font-family="Arial" font-size="12">2011-10</text>
+<circle cx="1065.0" cy="85.0" r="5" fill="#2878a5"/><text x="1065.0" y="550" transform="rotate(-40 1065.0 550)" font-family="Arial" font-size="12">2011-11</text>
+<line x1="80" x2="1065" y1="495.0" y2="495.0" stroke="#e2e8f0"/><text x="72" y="499.0" text-anchor="end" font-family="Arial" font-size="12">£0</text>
+<line x1="80" x2="1065" y1="392.5" y2="392.5" stroke="#e2e8f0"/><text x="72" y="396.5" text-anchor="end" font-family="Arial" font-size="12">£356,781</text>
+<line x1="80" x2="1065" y1="290.0" y2="290.0" stroke="#e2e8f0"/><text x="72" y="294.0" text-anchor="end" font-family="Arial" font-size="12">£713,562</text>
+<line x1="80" x2="1065" y1="187.5" y2="187.5" stroke="#e2e8f0"/><text x="72" y="191.5" text-anchor="end" font-family="Arial" font-size="12">£1,070,343</text>
+<line x1="80" x2="1065" y1="85.0" y2="85.0" stroke="#e2e8f0"/><text x="72" y="89.0" text-anchor="end" font-family="Arial" font-size="12">£1,427,125</text>
+</svg>

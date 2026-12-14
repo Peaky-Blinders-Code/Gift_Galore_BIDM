@@ -1,0 +1,26 @@
+GIFT GALORE - STAGE 5 ASSOCIATION DATA AUDIT
+==========================================================
+Input: basket_invoice_sku.csv
+SHA-256: d1bb23e835baf16881838f62d90f1cd7ee06c8a4bcb910a9ff1ffd7c84dd0c9a
+Invoice-SKU rows: 492,911
+Transactions: 18,957
+Unique StockCodes: 3,796
+Observed basket categories: 14
+Missing values: 0
+Duplicate invoice-SKU pairs: 0
+Unidentified invoices: 1,331
+Bulk-flagged invoices: 1
+Transactions excluding bulk invoices: 18,956
+Mean basket size: 26.0015 SKUs
+Median basket size: 15 SKUs
+Largest basket: Invoice 573585 (1,106 SKUs)
+Invoices with timestamp variance: 42
+
+TRANSACTION DEFINITION:
+One InvoiceNo = one transaction.
+One distinct canonical StockCode = one item.
+PairQuantity is a quantity measure, not item multiplicity.
+PairFactLineCount is a QA measure, not basket multiplicity.
+CustomerKey=-1 / Unidentified remains included.
+This handoff contains valid-sale merchandise baskets only.
+The original CSV was not changed.

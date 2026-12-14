@@ -1,0 +1,17 @@
+candidate,scaler,feature,training_center,training_scale
+candidate_A_core_rfm,standard,RecencyDays,91.73354688410018,98.64270369496988
+candidate_A_core_rfm,standard,FrequencyInvoices_log1p,1.3215222824774453,0.6735084966077228
+candidate_A_core_rfm,standard,MonetaryNetGBP_signed_log1p,6.497268895147526,1.3090912342773453
+candidate_A_core_rfm,robust,RecencyDays,50.0,127.0
+candidate_A_core_rfm,robust,FrequencyInvoices_log1p,1.0986122886681098,0.916290731874155
+candidate_A_core_rfm,robust,MonetaryNetGBP_signed_log1p,6.442006525981661,1.642278106094273
+candidate_B_rfm_behavior,standard,RecencyDays,91.73354688410018,98.64270369496988
+candidate_B_rfm_behavior,standard,FrequencyInvoices_log1p,1.3215222824774453,0.6735084966077228
+candidate_B_rfm_behavior,standard,MonetaryNetGBP_signed_log1p,6.497268895147526,1.3090912342773453
+candidate_B_rfm_behavior,standard,CategoryBreadth,8.155503785672686,3.3821347493211666
+candidate_B_rfm_behavior,standard,MeanBasketSKUs_log1p,2.8089604388863108,0.8183860414946655
+candidate_B_rfm_behavior,robust,RecencyDays,50.0,127.0
+candidate_B_rfm_behavior,robust,FrequencyInvoices_log1p,1.0986122886681098,0.916290731874155
+candidate_B_rfm_behavior,robust,MonetaryNetGBP_signed_log1p,6.442006525981661,1.642278106094273
+candidate_B_rfm_behavior,robust,CategoryBreadth,9.0,5.0
+candidate_B_rfm_behavior,robust,MeanBasketSKUs_log1p,2.875378466235574,1.0273117212279197

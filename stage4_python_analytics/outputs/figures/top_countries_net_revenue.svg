@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="550.0" y="42" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold">Top countries by net merchandise revenue</text>
+<text x="88" y="107.006" text-anchor="end" font-family="Arial" font-size="14">United Kingdom</text>
+<rect x="100" y="87.35" width="960.00" height="27.30" fill="#2878a5"/>
+<text x="1068.0" y="107.006" font-family="Arial" font-size="13">£7,883,044</text>
+<text x="88" y="149.006" text-anchor="end" font-family="Arial" font-size="14">Netherlands</text>
+<rect x="100" y="129.35" width="33.09" height="27.30" fill="#2878a5"/>
+<text x="141.09400089063567" y="149.006" font-family="Arial" font-size="13">£271,752</text>
+<text x="88" y="191.006" text-anchor="end" font-family="Arial" font-size="14">EIRE</text>
+<rect x="100" y="171.35" width="30.72" height="27.30" fill="#2878a5"/>
+<text x="138.7199485794562" y="191.006" font-family="Arial" font-size="13">£252,257</text>
+<text x="88" y="233.006" text-anchor="end" font-family="Arial" font-size="14">Germany</text>
+<rect x="100" y="213.35" width="23.60" height="27.30" fill="#2878a5"/>
+<text x="131.5979864945112" y="233.006" font-family="Arial" font-size="13">£193,775</text>
+<text x="88" y="275.006" text-anchor="end" font-family="Arial" font-size="14">France</text>
+<rect x="100" y="255.35" width="21.40" height="27.30" fill="#2878a5"/>
+<text x="129.39502464417353" y="275.006" font-family="Arial" font-size="13">£175,685</text>
+<text x="88" y="317.00600000000003" text-anchor="end" font-family="Arial" font-size="14">Australia</text>
+<rect x="100" y="297.35" width="16.67" height="27.30" fill="#2878a5"/>
+<text x="124.67447283072441" y="317.00600000000003" font-family="Arial" font-size="13">£136,922</text>
+<text x="88" y="359.00600000000003" text-anchor="end" font-family="Arial" font-size="14">Switzerland</text>
+<rect x="100" y="339.35" width="6.39" height="27.30" fill="#2878a5"/>
+<text x="114.39140529349487" y="359.00600000000003" font-family="Arial" font-size="13">£52,483</text>
+<text x="88" y="401.00600000000003" text-anchor="end" font-family="Arial" font-size="14">Spain</text>
+<rect x="100" y="381.35" width="6.27" height="27.30" fill="#2878a5"/>
+<text x="114.27208123270333" y="401.00600000000003" font-family="Arial" font-size="13">£51,503</text>
+<text x="88" y="443.00600000000003" text-anchor="end" font-family="Arial" font-size="14">Japan</text>
+<rect x="100" y="423.35" width="4.33" height="27.30" fill="#2878a5"/>
+<text x="112.3276749411752" y="443.00600000000003" font-family="Arial" font-size="13">£35,537</text>
+<text x="88" y="485.00600000000003" text-anchor="end" font-family="Arial" font-size="14">Belgium</text>
+<rect x="100" y="465.35" width="4.31" height="27.30" fill="#2878a5"/>
+<text x="112.30889762579044" y="485.00600000000003" font-family="Arial" font-size="13">£35,383</text>
+<text x="580.0" y="585" text-anchor="middle" font-family="Arial" font-size="14">GBP</text>
+</svg>

@@ -1,0 +1,7 @@
+﻿check,observed,status
+Model / scaler compatibility,True,PASS
+Customer rows / unique keys,4293 / 4293,PASS
+Cluster counts,"{""0"": 2052, ""1"": 1234, ""2"": 1007}",PASS
+Partition counts,"{""train"": 3434, ""validation"": 859}",PASS
+Predictions matching saved labels,4293,PASS
+Prediction mismatches,0,PASS

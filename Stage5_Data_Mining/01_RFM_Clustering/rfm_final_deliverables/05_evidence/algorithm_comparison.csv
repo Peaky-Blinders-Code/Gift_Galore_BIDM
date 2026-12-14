@@ -1,0 +1,4 @@
+algorithm,k,validation_silhouette,train_davies_bouldin,train_calinski_harabasz,smallest_cluster_pct_train,ari_vs_kmeans_train,note
+K-Means,3,0.4146,0.8359,3270.49,23.38,1.0,predict() built in; centroids interpretable
+Agglomerative (Ward),3,0.415,0.88,2891.6,19.74,0.6347,no predict(); validation assigned to nearest train centroid
+Gaussian Mixture,3,0.1728,1.5616,1355.87,28.39,0.1701,soft clusters; full covariance

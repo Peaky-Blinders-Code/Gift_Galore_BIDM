@@ -1,0 +1,7 @@
+partition,cluster_id,customers,partition_total,share_pct,cluster_name
+train,0,1653,3434,48.13628421665696,Regular / Moderate-value Active
+train,1,978,3434,28.479906814210832,High-value Frequent Active
+train,2,803,3434,23.383808969132208,Long-lapsed / Low-frequency
+validation,0,399,859,46.44935972060536,Regular / Moderate-value Active
+validation,1,256,859,29.80209545983702,High-value Frequent Active
+validation,2,204,859,23.748544819557626,Long-lapsed / Low-frequency

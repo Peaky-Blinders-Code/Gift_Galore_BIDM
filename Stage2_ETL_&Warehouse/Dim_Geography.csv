@@ -1,0 +1,39 @@
+CountryKey,Country,Region,Continent,MarketScope
+1,Australia,Oceania,Oceania,International
+2,Austria,Western Europe,Europe,International
+3,Bahrain,Middle East,Asia,International
+4,Belgium,Western Europe,Europe,International
+5,Brazil,South America,South America,International
+6,Canada,North America,North America,International
+7,Channel Islands,Western Europe,Europe,International
+8,Cyprus,Southern Europe,Europe,International
+9,Czech Republic,Eastern Europe,Europe,International
+10,Denmark,Northern Europe,Europe,International
+11,EIRE,Western Europe,Europe,International
+12,European Community,European Community Group,Europe,International
+13,Finland,Northern Europe,Europe,International
+14,France,Western Europe,Europe,International
+15,Germany,Western Europe,Europe,International
+16,Greece,Southern Europe,Europe,International
+17,Hong Kong,East Asia,Asia,International
+18,Iceland,Northern Europe,Europe,International
+19,Israel,Middle East,Asia,International
+20,Italy,Southern Europe,Europe,International
+21,Japan,East Asia,Asia,International
+22,Lebanon,Middle East,Asia,International
+23,Lithuania,Northern Europe,Europe,International
+24,Malta,Southern Europe,Europe,International
+25,Netherlands,Western Europe,Europe,International
+26,Norway,Northern Europe,Europe,International
+27,Poland,Eastern Europe,Europe,International
+28,Portugal,Southern Europe,Europe,International
+29,RSA,Southern Africa,Africa,International
+30,Saudi Arabia,Middle East,Asia,International
+31,Singapore,Southeast Asia,Asia,International
+32,Spain,Southern Europe,Europe,International
+33,Sweden,Northern Europe,Europe,International
+34,Switzerland,Western Europe,Europe,International
+35,USA,North America,North America,International
+36,United Arab Emirates,Middle East,Asia,International
+37,United Kingdom,United Kingdom,Europe,Domestic (UK)
+38,Unspecified,Unspecified,Unspecified,Unspecified

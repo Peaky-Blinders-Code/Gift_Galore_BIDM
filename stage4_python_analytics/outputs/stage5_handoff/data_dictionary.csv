@@ -1,0 +1,67 @@
+﻿Dataset,Field_or_Group,Definition_Unit_and_Constraints
+customer_rfm.csv,CustomerKey,"Registered warehouse surrogate key; join only, not predictor."
+customer_rfm.csv,ReferenceDate,Constant 2011-12-01.
+customer_rfm.csv,LastValidPurchaseDate,Most recent in-window merchandise Valid Sale invoice date.
+customer_rfm.csv,RecencyDays,Days from latest valid merchandise purchase to 2011-12-01.
+customer_rfm.csv,FrequencyInvoices,Distinct valid merchandise invoices in 2010-12-01..2011-11-30.
+customer_rfm.csv,MonetaryNetGBP,"Signed merchandise Valid Sale + Cancellation LineTotal in GBP, original amount preserved; for the K6 population of 4,293 registered customers each with at least one valid in-window merchandise purchase invoice (1 Dec 2010–30 Nov 2011)."
+customer_rfm.csv,GrossSalesGBP,"Gross merchandise Valid Sale LineTotal, GBP."
+customer_rfm.csv,CancellationAbsGBP,"Absolute value of merchandise Cancellation LineTotal, GBP."
+customer_rfm.csv,CancellationInvoices,Distinct in-window merchandise Cancellation invoices for the customer.
+customer_rfm.csv,CancellationInvoiceRatePct,"Distinct merchandise cancellation invoices divided by valid purchase invoices, percent."
+customer_rfm.csv,CustomerAOV_GBP,"Gross merchandise sales divided by distinct valid merchandise purchase invoices, GBP/invoice."
+customer_rfm.csv,MeanBasketSKUs,Mean distinct canonical StockCodes per valid purchase invoice.
+customer_rfm.csv,MedianBasketSKUs,Median distinct canonical StockCodes per valid purchase invoice.
+customer_rfm.csv,CategoryBreadth,Distinct merchandise categories purchased on valid sale invoices.
+customer_rfm.csv,ActiveMonths,Distinct YearMonth with a valid purchase.
+customer_rfm.csv,ValidSalesUnits,Sum of positive valid-sale quantity.
+customer_rfm.csv,DomesticInvoiceSharePct,Valid invoice share with Domestic (UK) market scope.
+customer_rfm.csv,InternationalInvoiceSharePct,Valid invoice share with International market scope.
+customer_rfm.csv,UnspecifiedInvoiceSharePct,Valid invoice share with Unspecified market scope.
+customer_rfm.csv,TradeMedianInvoiceUnits,Median valid units per invoice; raw proxy component.
+customer_rfm.csv,TradeMedianBasketSKUs,Median distinct SKUs per invoice; raw proxy component.
+customer_rfm.csv,TradeIntensityScore,"Descriptive full-window mean percentile score using the 4,293 eligible RFM customers only; never a prediction feature."
+customer_rfm.csv,TradeStyleProxy,Descriptive full-window flag (score >=0.90); never a prediction feature and not known B2B/B2C.
+customer_rfm.csv,TradeProxyRuleVersion,Descriptive proxy rule and scope identifier.
+nonreturn_model.csv,CustomerKey,"Registered warehouse surrogate key; join only, not predictor."
+nonreturn_model.csv,FeatureStart,Inclusive predictor window 2010-12-01 to 2011-08-31.
+nonreturn_model.csv,FeatureEnd,Inclusive predictor window 2010-12-01 to 2011-08-31.
+nonreturn_model.csv,LabelStart,Inclusive target window 2011-09-01 to 2011-11-30; metadata only.
+nonreturn_model.csv,LabelEnd,Inclusive target window 2011-09-01 to 2011-11-30; metadata only.
+nonreturn_model.csv,FeatureCutoffDate,2011-08-31; recency reference date.
+nonreturn_model.csv,RecencyDaysAtCutoff,Days since latest valid merchandise purchase on/before 2011-08-31.
+nonreturn_model.csv,FrequencyInvoices_DecAug,Distinct valid merchandise purchase invoices in feature window.
+nonreturn_model.csv,GrossSalesGBP_DecAug,"Gross merchandise Valid Sale revenue in feature window, GBP."
+nonreturn_model.csv,MonetaryNetGBP_DecAug,"Signed merchandise Valid Sale + Cancellation revenue in feature window, GBP."
+nonreturn_model.csv,CancellationAbsGBP_DecAug,"Absolute merchandise cancellation line revenue in feature window, GBP."
+nonreturn_model.csv,CancellationInvoiceRatePct_DecAug,"Distinct cancellation invoices divided by valid purchase invoices in feature window, percent."
+nonreturn_model.csv,MeanBasketSKUs_DecAug,Mean distinct StockCodes per valid feature-window purchase invoice.
+nonreturn_model.csv,MedianBasketSKUs_DecAug,Median distinct StockCodes per valid feature-window purchase invoice.
+nonreturn_model.csv,CategoryBreadth_DecAug,Distinct categories in valid feature-window purchases.
+nonreturn_model.csv,ActiveMonths_DecAug,Distinct YearMonth with valid purchase in feature window.
+nonreturn_model.csv,ValidSalesUnits_DecAug,Sum of valid purchase quantities in feature window.
+nonreturn_model.csv,DomesticInvoiceSharePct_DecAug,"Feature-window valid invoice share, Domestic (UK), percent."
+nonreturn_model.csv,InternationalInvoiceSharePct_DecAug,"Feature-window valid invoice share, International, percent."
+nonreturn_model.csv,UnspecifiedInvoiceSharePct_DecAug,"Feature-window valid invoice share, Unspecified, percent."
+nonreturn_model.csv,MedianValidInvoiceUnits_DecAug,Raw median valid units per invoice for Dec-Aug; percentile rank is not precomputed.
+nonreturn_model.csv,MedianBasketSKUs_Raw_DecAug,Raw median distinct SKUs per invoice for Dec-Aug; percentile rank is not precomputed.
+nonreturn_model.csv,target_nonreturn,1=no valid merchandise purchase in Sep–Nov; 0=at least one; cancellations do not count as returns.
+basket_invoice_sku.csv,InvoiceNo,Invoice key; basket grouping only.
+basket_invoice_sku.csv,InvoiceTimestamp,Minimum source timestamp for invoice.
+basket_invoice_sku.csv,YearMonth,"Invoice month, YYYY-MM."
+basket_invoice_sku.csv,Season,Stage 1 D7 season.
+basket_invoice_sku.csv,CustomerKey,Customer join key; -1 Unidentified is allowed for basket analysis.
+basket_invoice_sku.csv,IdentificationStatus,Registered or Unidentified.
+basket_invoice_sku.csv,Country,Transaction geography attributes.
+basket_invoice_sku.csv,Region,Transaction geography attributes.
+basket_invoice_sku.csv,Continent,Transaction geography attributes.
+basket_invoice_sku.csv,MarketScope,Transaction geography attributes.
+basket_invoice_sku.csv,ProductKey,Canonical product dimension identity.
+basket_invoice_sku.csv,StockCode,Canonical product dimension identity.
+basket_invoice_sku.csv,Description,"Modal dimension description; label only, not source-line description."
+basket_invoice_sku.csv,ProductCategory,Existing warehouse merchandise category.
+basket_invoice_sku.csv,PairQuantity,Sum of positive valid sale quantity for invoice-SKU pair.
+basket_invoice_sku.csv,PairGrossRevenueGBP,"Sum of pair LineTotal, GBP."
+basket_invoice_sku.csv,WeightedUnitPriceGBP,PairGrossRevenueGBP divided by PairQuantity.
+basket_invoice_sku.csv,PairFactLineCount,Number of fact lines aggregated into pair.
+basket_invoice_sku.csv,IsBulkPair,Existing warehouse sensitivity flag.

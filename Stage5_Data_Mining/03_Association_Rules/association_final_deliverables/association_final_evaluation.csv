@@ -1,0 +1,13 @@
+﻿metric,value,interpretation
+Pairwise strict stable rules at 1%,242.0,"Confidence >= 50%, lift > 1, minimum support count satisfied in all populations."
+Pairwise strong stable rules at 1%,56.0,"Confidence >= 70%, lift > 5, support threshold and stability satisfied."
+Unique pairs among strong pairwise rules,40.0,Unordered product pairs; directed rules can appear twice.
+Three-item strict stable rules at 1%,532.0,Stable rules with confidence >= 50% and lift > 1.
+Three-item strong stable rules at 1%,156.0,Stable rules with confidence >= 70% and lift > 5.
+Stable strong 2-to-1 rules,148.0,Two products in antecedent predict one product.
+Positive confidence improvement,148.0,Compared with the stronger single-product antecedent.
+Confidence improvement >= 10 pp,100.0,Descriptive incremental confidence improvement.
+Stable strong 1-to-2 rules,8.0,One product in antecedent predicts a joint pair.
+Median conditional pair enrichment,1.035965046538546,"Joint co-occurrence conditional on one product, relative to conditional independence."
+Mean conditional pair enrichment,1.0434050302135978,Descriptive conditional enrichment measure.
+Strong stable 1-to-2 rules with enrichment >= 1.5,0.0,No or limited additional joint-enrichment evidence.

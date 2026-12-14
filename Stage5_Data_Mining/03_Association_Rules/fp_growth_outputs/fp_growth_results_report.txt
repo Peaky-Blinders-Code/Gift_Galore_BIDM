@@ -1,0 +1,113 @@
+GIFT GALORE - STAGE 5
+FP-GROWTH ASSOCIATION RULE RESULTS
+=================================================================
+
+mlxtend version: 0.25.0
+Algorithm: FP-Growth
+Maximum itemset length: 2
+Exploratory minimum support: 0.5%
+Main reporting support: 1.0% (conservative sensitivity: 1.5%)
+Rule generation confidence threshold: 0.0
+Candidate screening: confidence >= 0.30 and lift > 1
+Strict candidate screening: confidence >= 0.50 and lift > 1
+
+METRIC DEFINITIONS:
+Support = P(A and B) across invoices.
+Confidence(A -> B) = P(B | A).
+Lift(A -> B) = Confidence(A -> B) / Support(B).
+Lift > 1 indicates positive co-occurrence association.
+Association does not establish causality.
+
+EXPERIMENT SUMMARY:
+
+primary_all | Support=0.500%
+Transactions: 18,957
+Frequent single items: 1,537
+Frequent product pairs: 7,647
+Directed rules: 15,294
+Candidate rules (Confidence >= 0.30, Lift > 1): 2,622
+
+primary_all | Support=1.000%
+Transactions: 18,957
+Frequent single items: 818
+Frequent product pairs: 890
+Directed rules: 1,780
+Candidate rules (Confidence >= 0.30, Lift > 1): 741
+
+primary_all | Support=1.500%
+Transactions: 18,957
+Frequent single items: 477
+Frequent product pairs: 239
+Directed rules: 478
+Candidate rules (Confidence >= 0.30, Lift > 1): 318
+
+excluding_bulk | Support=0.500%
+Transactions: 18,956
+Frequent single items: 1,537
+Frequent product pairs: 7,647
+Directed rules: 15,294
+Candidate rules (Confidence >= 0.30, Lift > 1): 2,622
+
+excluding_bulk | Support=1.000%
+Transactions: 18,956
+Frequent single items: 818
+Frequent product pairs: 890
+Directed rules: 1,780
+Candidate rules (Confidence >= 0.30, Lift > 1): 741
+
+excluding_bulk | Support=1.500%
+Transactions: 18,956
+Frequent single items: 477
+Frequent product pairs: 239
+Directed rules: 478
+Candidate rules (Confidence >= 0.30, Lift > 1): 318
+
+excluding_largest_basket | Support=0.500%
+Transactions: 18,956
+Frequent single items: 1,531
+Frequent product pairs: 7,468
+Directed rules: 14,936
+Candidate rules (Confidence >= 0.30, Lift > 1): 2,572
+
+excluding_largest_basket | Support=1.000%
+Transactions: 18,956
+Frequent single items: 816
+Frequent product pairs: 872
+Directed rules: 1,744
+Candidate rules (Confidence >= 0.30, Lift > 1): 734
+
+excluding_largest_basket | Support=1.500%
+Transactions: 18,956
+Frequent single items: 474
+Frequent product pairs: 236
+Directed rules: 472
+Candidate rules (Confidence >= 0.30, Lift > 1): 314
+
+excluding_bulk_and_largest | Support=0.500%
+Transactions: 18,955
+Frequent single items: 1,531
+Frequent product pairs: 7,468
+Directed rules: 14,936
+Candidate rules (Confidence >= 0.30, Lift > 1): 2,572
+
+excluding_bulk_and_largest | Support=1.000%
+Transactions: 18,955
+Frequent single items: 816
+Frequent product pairs: 872
+Directed rules: 1,744
+Candidate rules (Confidence >= 0.30, Lift > 1): 734
+
+excluding_bulk_and_largest | Support=1.500%
+Transactions: 18,955
+Frequent single items: 474
+Frequent product pairs: 236
+Directed rules: 472
+Candidate rules (Confidence >= 0.30, Lift > 1): 314
+
+IMPORTANT LIMITATIONS:
+Rules describe invoice-level co-occurrence.
+Unidentified invoices remain valid independent transactions.
+A large basket can generate many co-occurrences.
+Sensitivity results must be reviewed before selecting rules.
+No causal or promotional-effect claim is made.
+No final rules are selected automatically.

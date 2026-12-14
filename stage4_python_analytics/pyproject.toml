@@ -1,0 +1,9 @@
+[project]
+name = "gift-galore-stage4-analytics"
+version = "1.0.0"
+description = "Reproducible Stage 4 analysis of the verified Gift-Galore SQLite warehouse"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.uv]
+package = false

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="550.0" y="42" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold">Top merchandise categories by net revenue</text>
+<text x="88" y="107.006" text-anchor="end" font-family="Arial" font-size="14">Kitchen &amp; Dining</text>
+<rect x="100" y="87.35" width="960.00" height="27.30" fill="#2878a5"/>
+<text x="1068.0" y="107.006" font-family="Arial" font-size="13">£2,287,276</text>
+<text x="88" y="149.006" text-anchor="end" font-family="Arial" font-size="14">Home Décor</text>
+<rect x="100" y="129.35" width="567.97" height="27.30" fill="#2878a5"/>
+<text x="675.9656322696468" y="149.006" font-family="Arial" font-size="13">£1,353,223</text>
+<text x="88" y="191.006" text-anchor="end" font-family="Arial" font-size="14">Bags &amp; Travel</text>
+<rect x="100" y="171.35" width="458.51" height="27.30" fill="#2878a5"/>
+<text x="566.5104252357213" y="191.006" font-family="Arial" font-size="13">£1,092,437</text>
+<text x="88" y="233.006" text-anchor="end" font-family="Arial" font-size="14">Lighting &amp; Candles</text>
+<rect x="100" y="213.35" width="347.58" height="27.30" fill="#2878a5"/>
+<text x="455.5769041693117" y="233.006" font-family="Arial" font-size="13">£828,129</text>
+<text x="88" y="275.006" text-anchor="end" font-family="Arial" font-size="14">Stationery &amp; Paper</text>
+<rect x="100" y="255.35" width="330.82" height="27.30" fill="#2878a5"/>
+<text x="438.81707809393833" y="275.006" font-family="Arial" font-size="13">£788,198</text>
+<text x="88" y="317.00600000000003" text-anchor="end" font-family="Arial" font-size="14">Seasonal &amp; Party</text>
+<rect x="100" y="297.35" width="329.52" height="27.30" fill="#2878a5"/>
+<text x="437.52434027787103" y="317.00600000000003" font-family="Arial" font-size="13">£785,118</text>
+<text x="88" y="359.00600000000003" text-anchor="end" font-family="Arial" font-size="14">Novelty &amp; Gifts</text>
+<rect x="100" y="339.35" width="280.88" height="27.30" fill="#2878a5"/>
+<text x="388.8815171074293" y="359.00600000000003" font-family="Arial" font-size="13">£669,222</text>
+<text x="88" y="401.00600000000003" text-anchor="end" font-family="Arial" font-size="14">Garden &amp; Outdoor</text>
+<rect x="100" y="381.35" width="227.33" height="27.30" fill="#2878a5"/>
+<text x="335.3278137950531" y="401.00600000000003" font-family="Arial" font-size="13">£541,626</text>
+<text x="88" y="443.00600000000003" text-anchor="end" font-family="Arial" font-size="14">Home Textiles</text>
+<rect x="100" y="423.35" width="207.99" height="27.30" fill="#2878a5"/>
+<text x="315.9927363024765" y="443.00600000000003" font-family="Arial" font-size="13">£495,559</text>
+<text x="88" y="485.00600000000003" text-anchor="end" font-family="Arial" font-size="14">Food &amp; Sweets</text>
+<rect x="100" y="465.35" width="75.50" height="27.30" fill="#2878a5"/>
+<text x="183.49627459453012" y="485.00600000000003" font-family="Arial" font-size="13">£179,876</text>
+<text x="580.0" y="585" text-anchor="middle" font-family="Arial" font-size="14">GBP</text>
+</svg>

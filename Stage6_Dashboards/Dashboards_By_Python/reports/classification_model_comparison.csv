@@ -1,0 +1,5 @@
+selection_rank,model,accuracy,precision,recall,f1,roc_auc,pr_auc
+1,LogisticRegression,0.6908,0.6324,0.7,0.6645,0.7564,0.6661
+2,RandomForest,0.6486,0.5934,0.6241,0.6084,0.718,0.6032
+3,HistGradientBoosting,0.6425,0.5826,0.6448,0.6121,0.6954,0.576
+4,Baseline_Dummy,0.5626,0.0,0.0,0.0,0.5,0.4374

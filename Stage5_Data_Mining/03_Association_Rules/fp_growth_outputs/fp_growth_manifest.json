@@ -1,0 +1,39 @@
+{
+  "project": "Gift Galore - BIDM Stage 5",
+  "technique": "FP-Growth Association Rule Mining",
+  "mlxtend_version": "0.25.0",
+  "transaction_definition": "One InvoiceNo = one transaction; one distinct StockCode = one product item.",
+  "populations": [
+    "primary_all",
+    "excluding_bulk",
+    "excluding_largest_basket",
+    "excluding_bulk_and_largest"
+  ],
+  "minimum_support_levels": [
+    0.005,
+    0.01,
+    0.015
+  ],
+  "maximum_itemset_length": 2,
+  "association_rules": {
+    "generation_confidence_threshold": 0.0,
+    "candidate_screen_confidence": 0.3,
+    "strict_screen_confidence": 0.5,
+    "candidate_screen_lift": 1.0
+  },
+  "metrics": [
+    "Support",
+    "Confidence",
+    "Lift",
+    "Leverage",
+    "Conviction"
+  ],
+  "primary_population": "primary_all",
+  "sensitivity_populations": [
+    "excluding_bulk",
+    "excluding_largest_basket",
+    "excluding_bulk_and_largest"
+  ],
+  "max_len_note": "This run mines single items and product pairs. Three-item combinations require a separate justified run.",
+  "interpretation_note": "Association indicates co-occurrence, not causality."
+}

@@ -1,0 +1,49 @@
+GIFT GALORE - STAGE 5
+RFM CUSTOMER PROFILING REPORT
+============================================================
+
+SELECTED RFM MODEL:
+Algorithm: K-Means
+Feature Candidate: Core RFM
+Scaler: StandardScaler
+Clusters: 3
+
+MODEL EVALUATION:
+Validation Silhouette: 0.414622
+Training Silhouette (sampled): 0.410904
+Davies-Bouldin: 0.835853
+Bulk Sensitivity Overall ARI: 0.999231
+Standard vs Robust ARI: 0.981155
+
+CUSTOMER SEGMENT PROFILES:
+
+Cluster 0: Regular / Moderate-value Active
+Customers: 2,052
+Customer Share: 47.80%
+Median Recency: 42.00 days
+Median Frequency: 2.00 invoices
+Median Net Monetary: GBP 504.67
+Net Monetary Contribution: 15.96%
+
+Cluster 1: High-value Frequent Active
+Customers: 1,234
+Customer Share: 28.74%
+Median Recency: 17.00 days
+Median Frequency: 7.00 invoices
+Median Net Monetary: GBP 2506.68
+Net Monetary Contribution: 79.34%
+
+Cluster 2: Long-lapsed / Low-frequency
+Customers: 1,007
+Customer Share: 23.46%
+Median Recency: 245.00 days
+Median Frequency: 1.00 invoices
+Median Net Monetary: GBP 265.85
+Net Monetary Contribution: 4.71%
+
+IMPORTANT INTERPRETATION NOTES:
+Cluster numbers are arbitrary identifiers.
+Segment names are descriptive and provisional.
+A long Recency value does not independently prove permanent customer churn.
+Cluster profiles describe observed customer behaviour and are not causal findings.
+Final business recommendations belong to Stage 7.

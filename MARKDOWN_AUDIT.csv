@@ -1,0 +1,7 @@
+﻿Project-relative Markdown path,Disposition,Audit result
+docs/Phase3_Change_Record.md,Active change history,Retained as historical change record; not rewritten.
+docs/Stage_01_Business_Problem_and_Context.md,Current Stage 1 v3.1 candidate,Stage 1 formal approval remains pending.
+docs/Stage_04_Analytical_Design_and_Data_Contract.md,Stage 4 analytical design and data contract,Retained; consult its stated implementation and approval caveats.
+README_HANDOFF.md,Active Stage 1–5 working handoff,Updated to reflect RFM and Association workstreams; Non-return Classification and integrated Stage 5 report remain pending.
+stage4_python_analytics/outputs/RESULTS_SUMMARY.md,Generated Stage 4 findings summary,Retained as a Stage 4-scoped results summary.
+stage4_python_analytics/README.md,Stage 4 implementation guide,Retained as the Stage 4 reproduction guide.

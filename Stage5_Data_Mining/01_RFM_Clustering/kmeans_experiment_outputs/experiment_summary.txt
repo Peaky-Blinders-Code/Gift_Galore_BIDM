@@ -1,0 +1,17 @@
+GIFT GALORE - RFM K-MEANS EXPERIMENT SUMMARY
+=======================================================
+Model runs: 72
+Populations: all purchases and excluding bulk
+Feature candidates: Core RFM and RFM + Behaviour
+Scalers: StandardScaler and RobustScaler
+K range: 2 to 10
+Training silhouette sample size: 1000
+Validation silhouette: full validation partition
+Cluster assignments saved for each run.
+Bulk sensitivity compared using Adjusted Rand Index.
+
+IMPORTANT:
+No automatic final model selection was performed.
+Silhouette and other metrics are diagnostic evidence,
+not ground-truth proof of customer segments.
+Final features remain provisional pending Stage 1 approval.

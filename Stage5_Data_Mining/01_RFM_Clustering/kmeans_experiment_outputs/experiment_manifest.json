@@ -1,0 +1,66 @@
+{
+  "project": "Gift Galore - Stage 5 RFM K-Means",
+  "created_at_utc": "2026-12-07T05:45:19.394537+00:00",
+  "populations": {
+    "all_purchases": 4293,
+    "excluding_bulk": 4292,
+    "excluded_customer_keys": [
+      1
+    ]
+  },
+  "split_file": "split_assignments.csv",
+  "split_protocol": "Existing customer-level Stage 5 split; same common customers retain the same partition.",
+  "candidates": {
+    "candidate_A_core_rfm": [
+      "RecencyDays",
+      "FrequencyInvoices_log1p",
+      "MonetaryNetGBP_signed_log1p"
+    ],
+    "candidate_B_rfm_behavior": [
+      "RecencyDays",
+      "FrequencyInvoices_log1p",
+      "MonetaryNetGBP_signed_log1p",
+      "CategoryBreadth",
+      "MeanBasketSKUs_log1p"
+    ]
+  },
+  "scalers": [
+    "standard",
+    "robust"
+  ],
+  "k_values": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "random_state": 42,
+  "n_init": 20,
+  "max_iter": 500,
+  "training_silhouette_sample_size": 1000,
+  "validation_silhouette": "Full validation partition when labels permit.",
+  "transformations": {
+    "frequency": "log1p(x)",
+    "monetary": "sign(x) * log1p(abs(x))",
+    "mean_basket": "log1p(x)",
+    "recency": "raw",
+    "category_breadth": "raw"
+  },
+  "preprocessing_rule": "Fixed deterministic transformations; scaler fitted on training data only and applied unchanged to validation data.",
+  "metrics": [
+    "Inertia",
+    "Training Silhouette (sampled)",
+    "Validation Silhouette",
+    "Davies-Bouldin",
+    "Calinski-Harabasz",
+    "Cluster Sizes",
+    "Adjusted Rand Index for bulk sensitivity"
+  ],
+  "total_models": 72,
+  "sklearn_version": "1.9.1"
+}

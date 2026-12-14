@@ -1,0 +1,234 @@
+GIFT GALORE - STAGE 5
+RFM CUSTOMER PROFILING REPORT
+============================================================
+
+SELECTED RFM MODEL:
+Algorithm: K-Means
+Feature Candidate: Core RFM
+Scaler: StandardScaler
+Clusters: 3
+
+MODEL EVALUATION:
+Validation Silhouette: 0.414622
+Training Silhouette (sampled): 0.410904
+Davies-Bouldin: 0.835853
+Bulk Sensitivity Overall ARI: 0.999231
+Standard vs Robust ARI: 0.981155
+
+CUSTOMER SEGMENT PROFILES:
+
+Cluster 0: Regular / Moderate-value Active
+Customers: 2,052
+Customer Share: 47.80%
+Median Recency: 42.00 days
+Median Frequency: 2.00 invoices
+Median Net Monetary: GBP 504.67
+Net Monetary Contribution: 15.96%
+
+Cluster 1: High-value Frequent Active
+Customers: 1,234
+Customer Share: 28.74%
+Median Recency: 17.00 days
+Median Frequency: 7.00 invoices
+Median Net Monetary: GBP 2506.68
+Net Monetary Contribution: 79.34%
+
+Cluster 2: Long-lapsed / Low-frequency
+Customers: 1,007
+Customer Share: 23.46%
+Median Recency: 245.00 days
+Median Frequency: 1.00 invoices
+Median Net Monetary: GBP 265.85
+Net Monetary Contribution: 4.71%
+
+IMPORTANT INTERPRETATION NOTES:
+Cluster numbers are arbitrary identifiers.
+Segment names are descriptive and provisional.
+A long Recency value does not independently prove permanent customer churn.
+Cluster profiles describe observed customer behaviour and are not causal findings.
+Final business recommendations belong to Stage 7.
+
+MODEL SELECTION AND JUSTIFICATION
+
+K-Means was selected as a practical centroid-based clustering
+method because the objective is to partition customers into
+mutually exclusive groups using numerical RFM features.
+The method supports cluster-level profiling using centroids
+and customer assignments.
+
+A supplementary comparison was conducted using the same
+prepared Core RFM / StandardScaler training and validation
+features. K-Means, Agglomerative Clustering (Ward), and
+Gaussian Mixture were evaluated with three clusters.
+A separate DBSCAN parameter grid was evaluated on the
+training partition.
+
+ALTERNATIVE ALGORITHM COMPARISON
+
+Fixed-K comparison results:
+
+- K-Means: validation silhouette = 0.4146;
+  training Davies-Bouldin = 0.8359;
+  training Calinski-Harabasz = 3270.49;
+  smallest training cluster = 23.38%.
+
+- Agglomerative Clustering (Ward): validation silhouette = 0.4150;
+  training Davies-Bouldin = 0.8800;
+  training Calinski-Harabasz = 2891.60;
+  smallest training cluster = 19.74%.
+
+- Gaussian Mixture: validation silhouette = 0.1728;
+  training Davies-Bouldin = 1.5616;
+  training Calinski-Harabasz = 1355.87;
+  smallest training cluster = 28.39%.
+
+Ward achieved a validation silhouette only marginally above
+K-Means (0.4150 versus 0.4146). This small difference should
+not be interpreted as a meaningful or statistically tested
+advantage. Agglomerative Clustering does not provide a native
+predict() method, so validation customers were assigned to
+the nearest training cluster centroid. K-Means used its native
+predict() method, while Gaussian Mixture used predicted
+component labels. This difference limits strict like-for-like
+interpretation.
+
+K-Means achieved a lower training Davies-Bouldin score and
+a higher training Calinski-Harabasz score than the other
+two fixed-K methods. It also provides direct prediction and
+centroid-based customer profiling. Gaussian Mixture produced
+weaker internal evaluation results in this comparison.
+
+DBSCAN was evaluated using 15 combinations of eps and
+min_samples on the training partition. At eps = 0.35,
+the tested settings produced three clusters, with noise
+ranging from 5.30% to 20.50% and non-noise training
+silhouette scores from 0.1809 to 0.2016. Other parameter
+settings produced different numbers of clusters, including
+one, two, five, six, or thirteen clusters.
+
+DBSCAN silhouette scores were calculated only on non-noise
+training observations. They must not be directly compared
+with the fixed-K validation silhouette scores above.
+
+On balance, K-Means is selected for this RFM segmentation task based on the comparative evidence.
+Its validation silhouette is essentially tied with Ward,
+while its training Davies-Bouldin and Calinski-Harabasz
+results are stronger. Its native prediction method and
+centroid-based profiling also make it practical for this
+customer segmentation task. This is a reasoned selection
+among the tested methods, not proof that K-Means is
+universally superior.
+
+FEATURE SELECTION RATIONALE
+
+Candidate A (Core RFM) was selected over Candidate B
+(RFM + Behaviour) based on the comparative experiment results.
+
+Candidate A contains:
+- RecencyDays: days since the last valid purchase.
+- FrequencyInvoices_log1p: log1p transformation of invoice frequency.
+- MonetaryNetGBP_signed_log1p: signed-log transformation of net monetary value.
+
+The signed-log transformation preserves zero and negative
+monetary values while reducing the influence of extreme values.
+
+Candidate B additionally included CategoryBreadth and
+MeanBasketSKUs_log1p. Its best validation silhouette across
+the tested runs was 0.318983, compared with 0.414622 for
+the selected Core RFM configuration.
+
+Redundant or descriptive variables were excluded from model
+features. Examples include GrossSalesGBP (strongly correlated
+with MonetaryNetGBP, approximately 0.993), ActiveMonths
+(with FrequencyInvoices, approximately 0.962), and median
+basket size (with mean basket size, approximately 0.978).
+
+K AND SCALER SELECTION
+
+The selected configuration uses K=3 and StandardScaler.
+
+The selected configuration achieved a validation silhouette
+of 0.414622, the highest validation silhouette among the
+72 tested experiment runs.
+
+The Elbow Method was assessed using normalized inertia per
+training customer. The curve showed a substantial reduction
+from K=2 to K=3, followed by smaller incremental reductions
+as K increased. This suggests an elbow around K=3.
+
+The Silhouette comparison also achieved its highest
+validation value at K=3. Together, both diagnostics
+support the three-cluster solution within the tested range.
+
+StandardScaler achieved a validation silhouette of 0.414622,
+compared with 0.414168 for RobustScaler under the same
+all-purchases, Core RFM, K=3 configuration.
+
+The Standard-versus-Robust Adjusted Rand Index was 0.981155,
+indicating highly similar customer assignments between the
+two scaling approaches.
+
+The three-cluster solution also retained a minimum validation
+cluster share of approximately 23.75%, avoiding very small
+validation clusters in the selected configuration.
+
+These results support the selected configuration within
+the tested experiment design. They do not establish that
+K=3 or StandardScaler is universally optimal.
+
+FINAL PACKAGE VALIDATION
+
+Model/scaler compatibility: PASS
+Customer assignments tested: 4293
+Predictions matching saved assignments: 4293
+Prediction mismatches: 0
+Reproducibility: PASS
+
+This is a same-dataset artifact consistency check, not
+independent external validation.
+
+
+VALIDATION SELECTION CAVEAT
+
+The same validation partition of 859 customers was used
+to compare the 72 experiment configurations and select
+the highest-scoring candidate.
+
+Therefore, the reported validation silhouette is a
+model-selection metric, not an untouched final test estimate.
+
+Independent external validation using a new customer sample
+or a later time period was not conducted.
+
+The selected model should be evaluated on new data
+before claiming out-of-sample generalization.
+
+MODEL SELECTION AND INTERPRETATION NOTES
+
+The selected configuration is K-Means / Core RFM /
+StandardScaler / K=3, based on the comparative experiments
+and internal clustering evaluation metrics.
+
+This selection is supported within the tested data and
+evaluation design. It does not establish universal
+superiority or guarantee performance on future customers.
+
+Before applying the segments to business actions, the
+project team should confirm that the segment profiles
+align with the project's business problem and objectives.
+
+The 79.34% net monetary contribution for Cluster 1 applies
+only to the 4,293 included customer records, not total
+business revenue including unidentified customers.
+
+Long Recency alone does not prove permanent customer churn.
+Cluster IDs are arbitrary and segment names are descriptive.
+TradeStyleProxy is not a selected model feature.
+CancellationInvoiceRatePct is a count ratio, not a probability
+or a revenue cancellation rate.
+
+The model evaluation uses internal clustering metrics and
+a customer-level validation partition. No ground-truth
+customer segment labels are available.
+
+Business recommendations belong to Stage 7.

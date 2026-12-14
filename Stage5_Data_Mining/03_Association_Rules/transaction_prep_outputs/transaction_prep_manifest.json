@@ -1,0 +1,46 @@
+{
+  "project": "Gift Galore - Stage 5 Association",
+  "source_file": "basket_invoice_sku.csv",
+  "source_sha256": "d1bb23e835baf16881838f62d90f1cd7ee06c8a4bcb910a9ff1ffd7c84dd0c9a",
+  "source_rows": 492911,
+  "transaction_definition": "One InvoiceNo represents one transaction. Distinct canonical StockCode represents one item.",
+  "quantity_rule": "PairQuantity and PairFactLineCount do not multiply item presence.",
+  "unidentified_rule": "CustomerKey=-1 is a pooled sentinel, not one customer. Unidentified invoices remain included.",
+  "bulk_invoice_ids": [
+    541431
+  ],
+  "largest_basket": {
+    "invoice": 573585,
+    "sku_count": 1106
+  },
+  "populations": {
+    "primary_all": {
+      "excluded_invoices": [],
+      "transaction_count": 18957,
+      "output_file": "transactions_primary_all.csv"
+    },
+    "excluding_bulk": {
+      "excluded_invoices": [
+        541431
+      ],
+      "transaction_count": 18956,
+      "output_file": "transactions_excluding_bulk.csv"
+    },
+    "excluding_largest_basket": {
+      "excluded_invoices": [
+        573585
+      ],
+      "transaction_count": 18956,
+      "output_file": "transactions_excluding_largest_basket.csv"
+    },
+    "excluding_bulk_and_largest": {
+      "excluded_invoices": [
+        541431,
+        573585
+      ],
+      "transaction_count": 18955,
+      "output_file": "transactions_excluding_bulk_and_largest.csv"
+    }
+  },
+  "generated_at_utc": "2026-12-07T06:45:31.131945+00:00"
+}

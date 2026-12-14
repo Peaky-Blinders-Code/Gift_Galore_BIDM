@@ -1,0 +1,795 @@
+{
+  "integrity_check": [
+    "ok"
+  ],
+  "foreign_key_violations": [],
+  "schema": {
+    "objects": [
+      {
+        "name": "Dim_Customer",
+        "type": "table",
+        "sql": "CREATE TABLE Dim_Customer (\n        CustomerKey INTEGER PRIMARY KEY,\n        CustomerID TEXT NOT NULL,\n        IdentificationStatus TEXT NOT NULL\n    )"
+      },
+      {
+        "name": "Dim_Date",
+        "type": "table",
+        "sql": "CREATE TABLE Dim_Date (\n        DateKey INTEGER PRIMARY KEY,\n        FullDate TEXT NOT NULL,\n        Year INTEGER NOT NULL,\n        Quarter TEXT NOT NULL,\n        MonthNumber INTEGER NOT NULL,\n        MonthName TEXT NOT NULL,\n        YearMonth TEXT NOT NULL,\n        DayOfMonth INTEGER NOT NULL,\n        DayName TEXT NOT NULL,\n        IsWeekend INTEGER NOT NULL,\n        Season TEXT NOT NULL,\n        CohortPeriod TEXT NOT NULL\n    )"
+      },
+      {
+        "name": "Dim_Geography",
+        "type": "table",
+        "sql": "CREATE TABLE Dim_Geography (\n        CountryKey INTEGER PRIMARY KEY,\n        Country TEXT NOT NULL UNIQUE,\n        Region TEXT NOT NULL,\n        Continent TEXT NOT NULL,\n        MarketScope TEXT NOT NULL\n    )"
+      },
+      {
+        "name": "Dim_Product",
+        "type": "table",
+        "sql": "CREATE TABLE Dim_Product (\n        ProductKey INTEGER PRIMARY KEY,\n        StockCode TEXT NOT NULL UNIQUE,\n        Description TEXT NOT NULL,\n        ProductCategory TEXT NOT NULL,\n        Is_Merchandise INTEGER NOT NULL\n    )"
+      },
+      {
+        "name": "Fact_Sales",
+        "type": "table",
+        "sql": "CREATE TABLE Fact_Sales (\n        SalesKey INTEGER PRIMARY KEY,\n        DateKey INTEGER NOT NULL,\n        CustomerKey INTEGER NOT NULL,\n        ProductKey INTEGER NOT NULL,\n        CountryKey INTEGER NOT NULL,\n        InvoiceNo TEXT NOT NULL,\n        InvoiceTimestamp TEXT NOT NULL,\n        HourOfDay INTEGER NOT NULL,\n        Quantity INTEGER NOT NULL,\n        UnitPrice REAL NOT NULL,\n        LineTotal REAL NOT NULL,\n        TransactionType TEXT NOT NULL,\n        Is_Merchandise INTEGER NOT NULL,\n        Is_In_Window INTEGER NOT NULL,\n        Is_Bulk_Pair INTEGER NOT NULL,\n        FOREIGN KEY (DateKey) REFERENCES Dim_Date(DateKey),\n        FOREIGN KEY (CustomerKey) REFERENCES Dim_Customer(CustomerKey),\n        FOREIGN KEY (ProductKey) REFERENCES Dim_Product(ProductKey),\n        FOREIGN KEY (CountryKey) REFERENCES Dim_Geography(CountryKey)\n    )"
+      }
+    ],
+    "tables": {
+      "Dim_Customer": {
+        "columns": [
+          {
+            "cid": 0,
+            "name": "CustomerKey",
+            "type": "INTEGER",
+            "notnull": 0,
+            "dflt_value": null,
+            "pk": 1
+          },
+          {
+            "cid": 1,
+            "name": "CustomerID",
+            "type": "TEXT",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 2,
+            "name": "IdentificationStatus",
+            "type": "TEXT",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          }
+        ],
+        "foreign_keys": [],
+        "create_sql": "CREATE TABLE Dim_Customer (\n        CustomerKey INTEGER PRIMARY KEY,\n        CustomerID TEXT NOT NULL,\n        IdentificationStatus TEXT NOT NULL\n    )"
+      },
+      "Dim_Date": {
+        "columns": [
+          {
+            "cid": 0,
+            "name": "DateKey",
+            "type": "INTEGER",
+            "notnull": 0,
+            "dflt_value": null,
+            "pk": 1
+          },
+          {
+            "cid": 1,
+            "name": "FullDate",
+            "type": "TEXT",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 2,
+            "name": "Year",
+            "type": "INTEGER",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 3,
+            "name": "Quarter",
+            "type": "TEXT",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 4,
+            "name": "MonthNumber",
+            "type": "INTEGER",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 5,
+            "name": "MonthName",
+            "type": "TEXT",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 6,
+            "name": "YearMonth",
+            "type": "TEXT",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 7,
+            "name": "DayOfMonth",
+            "type": "INTEGER",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 8,
+            "name": "DayName",
+            "type": "TEXT",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 9,
+            "name": "IsWeekend",
+            "type": "INTEGER",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 10,
+            "name": "Season",
+            "type": "TEXT",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 11,
+            "name": "CohortPeriod",
+            "type": "TEXT",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          }
+        ],
+        "foreign_keys": [],
+        "create_sql": "CREATE TABLE Dim_Date (\n        DateKey INTEGER PRIMARY KEY,\n        FullDate TEXT NOT NULL,\n        Year INTEGER NOT NULL,\n        Quarter TEXT NOT NULL,\n        MonthNumber INTEGER NOT NULL,\n        MonthName TEXT NOT NULL,\n        YearMonth TEXT NOT NULL,\n        DayOfMonth INTEGER NOT NULL,\n        DayName TEXT NOT NULL,\n        IsWeekend INTEGER NOT NULL,\n        Season TEXT NOT NULL,\n        CohortPeriod TEXT NOT NULL\n    )"
+      },
+      "Dim_Geography": {
+        "columns": [
+          {
+            "cid": 0,
+            "name": "CountryKey",
+            "type": "INTEGER",
+            "notnull": 0,
+            "dflt_value": null,
+            "pk": 1
+          },
+          {
+            "cid": 1,
+            "name": "Country",
+            "type": "TEXT",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 2,
+            "name": "Region",
+            "type": "TEXT",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 3,
+            "name": "Continent",
+            "type": "TEXT",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 4,
+            "name": "MarketScope",
+            "type": "TEXT",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          }
+        ],
+        "foreign_keys": [],
+        "create_sql": "CREATE TABLE Dim_Geography (\n        CountryKey INTEGER PRIMARY KEY,\n        Country TEXT NOT NULL UNIQUE,\n        Region TEXT NOT NULL,\n        Continent TEXT NOT NULL,\n        MarketScope TEXT NOT NULL\n    )"
+      },
+      "Dim_Product": {
+        "columns": [
+          {
+            "cid": 0,
+            "name": "ProductKey",
+            "type": "INTEGER",
+            "notnull": 0,
+            "dflt_value": null,
+            "pk": 1
+          },
+          {
+            "cid": 1,
+            "name": "StockCode",
+            "type": "TEXT",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 2,
+            "name": "Description",
+            "type": "TEXT",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 3,
+            "name": "ProductCategory",
+            "type": "TEXT",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 4,
+            "name": "Is_Merchandise",
+            "type": "INTEGER",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          }
+        ],
+        "foreign_keys": [],
+        "create_sql": "CREATE TABLE Dim_Product (\n        ProductKey INTEGER PRIMARY KEY,\n        StockCode TEXT NOT NULL UNIQUE,\n        Description TEXT NOT NULL,\n        ProductCategory TEXT NOT NULL,\n        Is_Merchandise INTEGER NOT NULL\n    )"
+      },
+      "Fact_Sales": {
+        "columns": [
+          {
+            "cid": 0,
+            "name": "SalesKey",
+            "type": "INTEGER",
+            "notnull": 0,
+            "dflt_value": null,
+            "pk": 1
+          },
+          {
+            "cid": 1,
+            "name": "DateKey",
+            "type": "INTEGER",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 2,
+            "name": "CustomerKey",
+            "type": "INTEGER",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 3,
+            "name": "ProductKey",
+            "type": "INTEGER",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 4,
+            "name": "CountryKey",
+            "type": "INTEGER",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 5,
+            "name": "InvoiceNo",
+            "type": "TEXT",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 6,
+            "name": "InvoiceTimestamp",
+            "type": "TEXT",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 7,
+            "name": "HourOfDay",
+            "type": "INTEGER",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 8,
+            "name": "Quantity",
+            "type": "INTEGER",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 9,
+            "name": "UnitPrice",
+            "type": "REAL",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 10,
+            "name": "LineTotal",
+            "type": "REAL",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 11,
+            "name": "TransactionType",
+            "type": "TEXT",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 12,
+            "name": "Is_Merchandise",
+            "type": "INTEGER",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 13,
+            "name": "Is_In_Window",
+            "type": "INTEGER",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          },
+          {
+            "cid": 14,
+            "name": "Is_Bulk_Pair",
+            "type": "INTEGER",
+            "notnull": 1,
+            "dflt_value": null,
+            "pk": 0
+          }
+        ],
+        "foreign_keys": [
+          {
+            "id": 0,
+            "seq": 0,
+            "table": "Dim_Geography",
+            "from": "CountryKey",
+            "to": "CountryKey",
+            "on_update": "NO ACTION",
+            "on_delete": "NO ACTION",
+            "match": "NONE"
+          },
+          {
+            "id": 1,
+            "seq": 0,
+            "table": "Dim_Product",
+            "from": "ProductKey",
+            "to": "ProductKey",
+            "on_update": "NO ACTION",
+            "on_delete": "NO ACTION",
+            "match": "NONE"
+          },
+          {
+            "id": 2,
+            "seq": 0,
+            "table": "Dim_Customer",
+            "from": "CustomerKey",
+            "to": "CustomerKey",
+            "on_update": "NO ACTION",
+            "on_delete": "NO ACTION",
+            "match": "NONE"
+          },
+          {
+            "id": 3,
+            "seq": 0,
+            "table": "Dim_Date",
+            "from": "DateKey",
+            "to": "DateKey",
+            "on_update": "NO ACTION",
+            "on_delete": "NO ACTION",
+            "match": "NONE"
+          }
+        ],
+        "create_sql": "CREATE TABLE Fact_Sales (\n        SalesKey INTEGER PRIMARY KEY,\n        DateKey INTEGER NOT NULL,\n        CustomerKey INTEGER NOT NULL,\n        ProductKey INTEGER NOT NULL,\n        CountryKey INTEGER NOT NULL,\n        InvoiceNo TEXT NOT NULL,\n        InvoiceTimestamp TEXT NOT NULL,\n        HourOfDay INTEGER NOT NULL,\n        Quantity INTEGER NOT NULL,\n        UnitPrice REAL NOT NULL,\n        LineTotal REAL NOT NULL,\n        TransactionType TEXT NOT NULL,\n        Is_Merchandise INTEGER NOT NULL,\n        Is_In_Window INTEGER NOT NULL,\n        Is_Bulk_Pair INTEGER NOT NULL,\n        FOREIGN KEY (DateKey) REFERENCES Dim_Date(DateKey),\n        FOREIGN KEY (CustomerKey) REFERENCES Dim_Customer(CustomerKey),\n        FOREIGN KEY (ProductKey) REFERENCES Dim_Product(ProductKey),\n        FOREIGN KEY (CountryKey) REFERENCES Dim_Geography(CountryKey)\n    )"
+      }
+    },
+    "foreign_keys": [
+      {
+        "table": "Dim_Geography",
+        "id": 0,
+        "seq": 0,
+        "from": "CountryKey",
+        "to": "CountryKey",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "table": "Dim_Product",
+        "id": 1,
+        "seq": 0,
+        "from": "ProductKey",
+        "to": "ProductKey",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "table": "Dim_Customer",
+        "id": 2,
+        "seq": 0,
+        "from": "CustomerKey",
+        "to": "CustomerKey",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "table": "Dim_Date",
+        "id": 3,
+        "seq": 0,
+        "from": "DateKey",
+        "to": "DateKey",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "check": "SQLite integrity_check",
+      "status": "PASS",
+      "actual": [
+        "ok"
+      ],
+      "expected": [
+        "ok"
+      ]
+    },
+    {
+      "check": "Foreign-key integrity",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "Required table objects",
+      "status": "PASS",
+      "actual": [
+        [
+          "Dim_Customer",
+          "table"
+        ],
+        [
+          "Dim_Date",
+          "table"
+        ],
+        [
+          "Dim_Geography",
+          "table"
+        ],
+        [
+          "Dim_Product",
+          "table"
+        ],
+        [
+          "Fact_Sales",
+          "table"
+        ]
+      ],
+      "expected": "5 required tables; no views in verified baseline"
+    },
+    {
+      "check": "Exact baseline schema and primary keys",
+      "status": "PASS",
+      "actual": {
+        "columns": {
+          "Dim_Customer": [
+            "CustomerKey",
+            "CustomerID",
+            "IdentificationStatus"
+          ],
+          "Dim_Date": [
+            "DateKey",
+            "FullDate",
+            "Year",
+            "Quarter",
+            "MonthNumber",
+            "MonthName",
+            "YearMonth",
+            "DayOfMonth",
+            "DayName",
+            "IsWeekend",
+            "Season",
+            "CohortPeriod"
+          ],
+          "Dim_Geography": [
+            "CountryKey",
+            "Country",
+            "Region",
+            "Continent",
+            "MarketScope"
+          ],
+          "Dim_Product": [
+            "ProductKey",
+            "StockCode",
+            "Description",
+            "ProductCategory",
+            "Is_Merchandise"
+          ],
+          "Fact_Sales": [
+            "SalesKey",
+            "DateKey",
+            "CustomerKey",
+            "ProductKey",
+            "CountryKey",
+            "InvoiceNo",
+            "InvoiceTimestamp",
+            "HourOfDay",
+            "Quantity",
+            "UnitPrice",
+            "LineTotal",
+            "TransactionType",
+            "Is_Merchandise",
+            "Is_In_Window",
+            "Is_Bulk_Pair"
+          ]
+        },
+        "primary_keys": {
+          "Dim_Customer": [
+            "CustomerKey"
+          ],
+          "Dim_Date": [
+            "DateKey"
+          ],
+          "Dim_Geography": [
+            "CountryKey"
+          ],
+          "Dim_Product": [
+            "ProductKey"
+          ],
+          "Fact_Sales": [
+            "SalesKey"
+          ]
+        }
+      },
+      "expected": {
+        "columns": {
+          "Fact_Sales": [
+            "SalesKey",
+            "DateKey",
+            "CustomerKey",
+            "ProductKey",
+            "CountryKey",
+            "InvoiceNo",
+            "InvoiceTimestamp",
+            "HourOfDay",
+            "Quantity",
+            "UnitPrice",
+            "LineTotal",
+            "TransactionType",
+            "Is_Merchandise",
+            "Is_In_Window",
+            "Is_Bulk_Pair"
+          ],
+          "Dim_Date": [
+            "DateKey",
+            "FullDate",
+            "Year",
+            "Quarter",
+            "MonthNumber",
+            "MonthName",
+            "YearMonth",
+            "DayOfMonth",
+            "DayName",
+            "IsWeekend",
+            "Season",
+            "CohortPeriod"
+          ],
+          "Dim_Customer": [
+            "CustomerKey",
+            "CustomerID",
+            "IdentificationStatus"
+          ],
+          "Dim_Product": [
+            "ProductKey",
+            "StockCode",
+            "Description",
+            "ProductCategory",
+            "Is_Merchandise"
+          ],
+          "Dim_Geography": [
+            "CountryKey",
+            "Country",
+            "Region",
+            "Continent",
+            "MarketScope"
+          ]
+        },
+        "primary_keys": {
+          "Fact_Sales": [
+            "SalesKey"
+          ],
+          "Dim_Date": [
+            "DateKey"
+          ],
+          "Dim_Customer": [
+            "CustomerKey"
+          ],
+          "Dim_Product": [
+            "ProductKey"
+          ],
+          "Dim_Geography": [
+            "CountryKey"
+          ]
+        }
+      }
+    },
+    {
+      "check": "Four fact-to-dimension foreign keys",
+      "status": "PASS",
+      "actual": 4,
+      "expected": 4
+    },
+    {
+      "check": "Row count Fact_Sales",
+      "status": "PASS",
+      "actual": 536641,
+      "expected": 536641
+    },
+    {
+      "check": "Row count Dim_Date",
+      "status": "PASS",
+      "actual": 305,
+      "expected": 305
+    },
+    {
+      "check": "Row count Dim_Customer",
+      "status": "PASS",
+      "actual": 4373,
+      "expected": 4373
+    },
+    {
+      "check": "Row count Dim_Product",
+      "status": "PASS",
+      "actual": 3958,
+      "expected": 3958
+    },
+    {
+      "check": "Row count Dim_Geography",
+      "status": "PASS",
+      "actual": 38,
+      "expected": 38
+    },
+    {
+      "check": "Source date coverage",
+      "status": "PASS",
+      "actual": [
+        "2010-12-01 08:26:00",
+        "2011-12-09 12:50:00",
+        "2010-12-01 08:26:00",
+        "2011-11-30 17:42:00"
+      ],
+      "expected": "2010-12-01 to 2011-12-09; in-window ends 2011-11-30"
+    },
+    {
+      "check": "Transaction type domain/counts",
+      "status": "PASS",
+      "actual": {
+        "Adjustment": 2513,
+        "Cancellation": 9251,
+        "Valid Sale": 524877
+      },
+      "expected": {
+        "Valid Sale": 524877,
+        "Cancellation": 9251,
+        "Adjustment": 2513
+      }
+    },
+    {
+      "check": "Merchandise flag counts",
+      "status": "PASS",
+      "actual": {
+        "0": 2944,
+        "1": 533697
+      },
+      "expected": {
+        "0": 2944,
+        "1": 533697
+      }
+    },
+    {
+      "check": "Fact grain SalesKey uniqueness",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "Binary flag domains",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "In-window merchandise scope",
+      "status": "PASS",
+      "actual": 508544,
+      "expected": 508544
+    },
+    {
+      "check": "Canonical SKU and merchandise category counts",
+      "status": "PASS",
+      "actual": {
+        "canonical_stockcodes": 3958,
+        "merchandise_categories": 15
+      },
+      "expected": {
+        "canonical_stockcodes": 3958,
+        "merchandise_categories": 15
+      }
+    },
+    {
+      "check": "Eligible registered full-window buyers",
+      "status": "PASS",
+      "actual": 4293,
+      "expected": 4293
+    },
+    {
+      "check": "Eligible Dec-Aug non-return cohort",
+      "status": "PASS",
+      "actual": 3314,
+      "expected": 3314
+    }
+  ],
+  "input_sha256": "29a6844b446c16b5412aad07bcdbf23a8d2881639a06a6b2d59c693920b28b88",
+  "fact_counts": {
+    "transaction_type": {
+      "Adjustment": 2513,
+      "Cancellation": 9251,
+      "Valid Sale": 524877
+    },
+    "merchandise": {
+      "0": 2944,
+      "1": 533697
+    },
+    "in_window_merchandise": 508544
+  },
+  "date_coverage": [
+    "2010-12-01 08:26:00",
+    "2011-12-09 12:50:00",
+    "2010-12-01 08:26:00",
+    "2011-11-30 17:42:00"
+  ]
+}

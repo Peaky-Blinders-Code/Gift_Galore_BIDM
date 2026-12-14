@@ -1,0 +1,27 @@
+GIFT GALORE - STAGE 5
+RFM INITIAL EDA AND DATA QUALITY REPORT
+=======================================================
+
+Dataset: customer_rfm.csv
+Number of customers: 4,293
+Number of columns: 24
+Unique customers: 4,293
+Missing values: 0
+Duplicate customer keys: 0
+
+Reference date: 2011-12-01
+Last purchase date range: 2010-12-01 to 2011-11-30
+Recency date consistency: PASS
+Market share validation: PASS
+
+Negative MonetaryNetGBP values retained: 2
+Zero MonetaryNetGBP values: 11
+
+TradeStyleProxy distribution: {0: 4077, 1: 216}
+
+IMPORTANT NOTES:
+1. CustomerKey is an identifier, not a clustering feature.
+2. Negative MonetaryNetGBP values must be preserved.
+3. TradeIntensityScore and TradeStyleProxy are full-population descriptive proxy outputs.
+4. This script performs EDA only; no clustering model has been fitted.
+5. Final transformations and scaling must be fitted on the designated training partition only.

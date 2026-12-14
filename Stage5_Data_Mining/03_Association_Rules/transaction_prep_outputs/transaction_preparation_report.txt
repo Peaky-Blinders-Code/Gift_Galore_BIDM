@@ -1,0 +1,46 @@
+GIFT GALORE - ASSOCIATION TRANSACTION PREPARATION
+============================================================
+
+TRANSACTION DEFINITION:
+One invoice number = one transaction.
+One distinct StockCode = one product item.
+Quantity does not create repeated basket items.
+Unidentified invoices remain included.
+
+POPULATION COMPARISON:
+
+primary_all
+Transactions: 18,957
+Unique products: 3,796
+Mean basket size: 26.00
+Median basket size: 15.00
+Maximum basket size: 1,106
+
+excluding_bulk
+Transactions: 18,956
+Unique products: 3,796
+Mean basket size: 26.00
+Median basket size: 15.00
+Maximum basket size: 1,106
+
+excluding_largest_basket
+Transactions: 18,956
+Unique products: 3,794
+Mean basket size: 25.94
+Median basket size: 15.00
+Maximum basket size: 703
+
+excluding_bulk_and_largest
+Transactions: 18,955
+Unique products: 3,794
+Mean basket size: 25.95
+Median basket size: 15.00
+Maximum basket size: 703
+
+SENSITIVITY DESIGN:
+Primary: all invoices.
+Sensitivity 1: exclude the bulk invoice.
+Sensitivity 2: exclude the largest basket.
+Sensitivity 3: exclude both invoices.
+
+No original source values were changed.

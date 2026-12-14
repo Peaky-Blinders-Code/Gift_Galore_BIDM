@@ -1,0 +1,3 @@
+QtyBucket,LineCount,DistinctInvoices,DistinctSKUs,RegisteredLines,UnidentifiedLines
+Negative/Zero Qty (Write-off),1336,1336,1082,0,1336
+Positive Qty (Promo/Bundle Candidate),1156,803,673,33,1123

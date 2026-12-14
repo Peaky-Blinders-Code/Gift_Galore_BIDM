@@ -1,0 +1,2 @@
+InvoiceNo,InvoiceTimestamp,YearMonth,Season,CustomerKey,IdentificationStatus,Country,Region,Continent,MarketScope,ProductKey,StockCode,Description,ProductCategory,PairQuantity,PairGrossRevenueGBP,WeightedUnitPriceGBP,PairFactLineCount,IsBulkPair,InvoiceTimestampParsed
+541431,2011-01-18 10:01:00,2011-01,Winter,1,Registered,United Kingdom,United Kingdom,Europe,Domestic (UK),2056,23166,MEDIUM CERAMIC TOP STORAGE JAR,Kitchen & Dining,74215,77183.6,1.04,1,1,2011-01-18 10:01:00

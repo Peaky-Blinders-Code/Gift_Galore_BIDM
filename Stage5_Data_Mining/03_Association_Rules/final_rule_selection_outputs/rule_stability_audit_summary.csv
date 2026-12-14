@@ -1,0 +1,9 @@
+﻿technique,support,threshold,confidence_minimum,lift_strictly_greater_than,primary_qualified,excluding_bulk_qualified,excluding_largest_qualified,excluding_both_qualified,present_in_all_four,qualifies_in_all_four
+pairwise,0.01,strict,0.5,1.0,244,244,242,242,243,242
+pairwise,0.01,strong,0.7,5.0,56,56,56,56,56,56
+pairwise,0.015,strict,0.5,1.0,103,103,100,100,101,100
+pairwise,0.015,strong,0.7,5.0,17,17,17,17,17,17
+three_item,0.01,strict,0.5,1.0,555,555,532,532,534,532
+three_item,0.01,strong,0.7,5.0,165,165,156,156,158,156
+three_item,0.015,strict,0.5,1.0,110,110,107,107,108,107
+three_item,0.015,strong,0.7,5.0,30,30,28,28,29,28

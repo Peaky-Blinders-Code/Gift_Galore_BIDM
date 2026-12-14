@@ -1,0 +1,268 @@
+
+/* =========================================
+   GIFT GALORE - DASHBOARD THEME
+   ========================================= */
+
+:root {
+    --champagne-gold: #B88746;
+    --dark-mocha: #593B32;
+    --sage-green: #879078;
+    --dusty-rose: #A86F68;
+    --warm-cream: #F5EFE6;
+    --pure-white: #FFFFFF;
+    --main-text: #49372F;
+    --muted-text: #81766F;
+}
+
+/* Main application background */
+.stApp {
+    background-color: var(--warm-cream);
+    color: var(--main-text);
+}
+
+/* Main content area */
+section[data-testid="stMain"] {
+    background-color: var(--warm-cream);
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: var(--dark-mocha);
+}
+
+section[data-testid="stSidebar"] * {
+    color: var(--pure-white);
+}
+
+/* Main headings */
+h1, h2, h3 {
+    color: var(--dark-mocha) !important;
+    font-weight: 700 !important;
+}
+
+/* Paragraphs and labels */
+p, label, .stMarkdown {
+    color: var(--main-text);
+}
+
+/* Metric cards */
+div[data-testid="stMetric"] {
+    background-color: var(--pure-white);
+    border: 1px solid #E8DCCB;
+    border-left: 4px solid var(--champagne-gold);
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 3px 12px rgba(89, 59, 50, 0.06);
+}
+
+div[data-testid="stMetricLabel"] {
+    color: var(--muted-text) !important;
+}
+
+div[data-testid="stMetricValue"] {
+    color: var(--dark-mocha) !important;
+    font-weight: 700;
+}
+
+/* Buttons */
+.stButton > button {
+    background-color: var(--champagne-gold);
+    color: var(--pure-white);
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.stButton > button:hover {
+    background-color: var(--dark-mocha);
+    color: var(--pure-white);
+}
+
+/* Select boxes and inputs */
+div[data-baseweb="select"] > div,
+div[data-baseweb="input"] > div {
+    background-color: var(--pure-white);
+    border-color: #D9C8B5;
+    border-radius: 8px;
+}
+
+/* Dataframes */
+div[data-testid="stDataFrame"] {
+    background-color: var(--pure-white);
+    border-radius: 10px;
+}
+
+/* Dividers */
+hr {
+    border-color: #E3D6C7;
+}
+
+/* Alerts */
+div[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+/* Expanders */
+div[data-testid="stExpander"] {
+    background-color: var(--pure-white);
+    border: 1px solid #E8DCCB;
+    border-radius: 10px;
+}
+
+/* Remove excessive top spacing */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* Success message - readable premium style */
+div[data-testid="stAlert"] {
+    background-color: #E8EDE4 !important;
+    border: 1px solid #879078 !important;
+    border-left: 5px solid #879078 !important;
+    border-radius: 10px !important;
+    color: #593B32 !important;
+}
+
+div[data-testid="stAlert"] p,
+div[data-testid="stAlert"] span,
+div[data-testid="stAlert"] [data-testid="stMarkdownContainer"] {
+    color: #593B32 !important;
+    font-weight: 600 !important;
+}
+
+div[data-testid="stAlert"] svg {
+    fill: #879078 !important;
+    color: #879078 !important;
+}
+/* Custom database connection status */
+.database-status {
+    background-color: #E8EDE4;
+    color: #593B32;
+    border: 1px solid #879078;
+    border-left: 5px solid #879078;
+    border-radius: 10px;
+    padding: 16px 20px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.status-dot {
+    width: 10px;
+    height: 10px;
+    background-color: #879078;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+/* Light Sidebar Theme */
+[data-testid="stSidebar"] {
+    background-color: #F5EFE6 !important;
+}
+
+[data-testid="stSidebar"] > div {
+    background-color: #F5EFE6 !important;
+}
+
+[data-testid="stSidebar"] * {
+    color: #593B32 !important;
+}
+
+/* Sidebar Navigation Links */
+[data-testid="stSidebar"] a {
+    background-color: transparent !important;
+    color: #593B32 !important;
+    border-radius: 8px;
+}
+
+/* Hover Effect */
+[data-testid="stSidebar"] a:hover {
+    background-color: #E8D8C3 !important;
+    color: #593B32 !important;
+}
+
+/* Selected Page */
+[data-testid="stSidebar"] a[aria-current="page"] {
+    background-color: #E8D8C3 !important;
+    color: #593B32 !important;
+    border-left: 4px solid #B88746 !important;
+    font-weight: 700 !important;
+}
+
+/* Force Light Theme on Sidebar */
+section[data-testid="stSidebar"] {
+    background: #F5EFE6 !important;
+}
+
+section[data-testid="stSidebar"] > div {
+    background: #F5EFE6 !important;
+}
+
+section[data-testid="stSidebar"] nav {
+    background: #F5EFE6 !important;
+}
+
+section[data-testid="stSidebar"] nav a {
+    background: transparent !important;
+    color: #593B32 !important;
+    border-radius: 8px !important;
+}
+
+section[data-testid="stSidebar"] nav a p {
+    color: #593B32 !important;
+    font-weight: 600 !important;
+}
+
+section[data-testid="stSidebar"] nav a:hover {
+    background: #E8D8C3 !important;
+}
+
+section[data-testid="stSidebar"] nav a[aria-current="page"] {
+    background: #E8D8C3 !important;
+    border-left: 4px solid #B88746 !important;
+}
+
+section[data-testid="stSidebar"] nav a[aria-current="page"] p {
+    color: #593B32 !important;
+}
+
+/* Gift Galore - Streamlit Page Navigation */
+[data-testid="stSidebarNav"] {
+    background-color: #F5EFE6 !important;
+}
+
+[data-testid="stSidebarNav"] ul {
+    background-color: #F5EFE6 !important;
+}
+
+[data-testid="stSidebarNav"] li {
+    background-color: transparent !important;
+}
+
+[data-testid="stSidebarNav"] a {
+    background-color: #F5EFE6 !important;
+    color: #593B32 !important;
+    border-radius: 8px !important;
+}
+
+[data-testid="stSidebarNav"] a span,
+[data-testid="stSidebarNav"] a p {
+    color: #593B32 !important;
+}
+
+[data-testid="stSidebarNav"] a:hover {
+    background-color: #E8D8C3 !important;
+}
+
+[data-testid="stSidebarNav"] a[aria-current="page"] {
+    background-color: #E8D8C3 !important;
+    border-left: 4px solid #B88746 !important;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #F5EFE6 !important;
+}

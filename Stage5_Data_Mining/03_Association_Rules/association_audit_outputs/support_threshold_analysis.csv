@@ -1,0 +1,4 @@
+minimum_support,minimum_invoice_count,frequent_single_items,transaction_count
+0.005,95,1537,18957
+0.01,190,818,18957
+0.015,285,477,18957

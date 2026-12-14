@@ -1,0 +1,39 @@
+﻿Country,Region,Continent,MarketScope,ValidMerchandiseInvoices,GrossSalesGBP,CancellationAbsGBP,NetRevenueGBP,UnidentifiedNetRevenueGBP
+United Kingdom,United Kingdom,Europe,Domestic (UK),17157,8153163.34,270119.52,7883043.82,1376893.91
+Netherlands,Western Europe,Europe,International,90,272161.32,409.79999999999995,271751.52,0
+EIRE,Western Europe,Europe,International,272,263709.97,11452.99,252256.98,12350.88
+Germany,Western Europe,Europe,International,426,198356.98,4582.0199999999995,193774.96,0
+France,Western Europe,Europe,International,365,177954.08,2268.75,175685.33,691.06
+Australia,Oceania,Oceania,International,56,138103.81,1181.31,136922.5,0
+Switzerland,Western Europe,Europe,International,50,53065.6,582.55,52483.05,623.65
+Spain,Southern Europe,Europe,International,86,55418.35,3915.13,51503.22,0
+Japan,East Asia,Asia,International,19,37416.37,1879.65,35536.72,0
+Belgium,Western Europe,Europe,International,94,35638.61,256.08,35382.53,0
+Sweden,Northern Europe,Europe,International,33,36590.83,1424.42,35166.409999999996,0
+Norway,Northern Europe,Europe,International,29,29708.94,161.68,29547.26,0
+Portugal,Southern Europe,Europe,International,46,24534.92,137.4,24397.52,307.21
+Channel Islands,Western Europe,Europe,International,24,19799.14,66.9,19732.24,0
+Denmark,Northern Europe,Europe,International,17,18060.44,169.2,17891.239999999998,0
+Finland,Northern Europe,Europe,International,37,17272.12,39.26,17232.86,0
+Italy,Southern Europe,Europe,International,34,15619.789999999999,543.9,15075.89,0
+Cyprus,Southern Europe,Europe,International,14,13167.16,232.15,12935.01,0
+Hong Kong,East Asia,Asia,International,7,9744.19,10.95,9733.24,9733.24
+Singapore,Southeast Asia,Asia,International,4,9120.39,0,9120.39,0
+Austria,Western Europe,Europe,International,16,8219.48,44.36,8175.12,0
+Israel,Middle East,Asia,International,8,8129.41,227.44,7901.97,913.57
+Poland,Eastern Europe,Europe,International,19,6974.65,121.50999999999999,6853.14,0
+Unspecified,Unspecified,Unspecified,Unspecified,13,4740.94,0,4740.94,2080.17
+Iceland,Northern Europe,Europe,International,6,4085.18,0,4085.18,0
+Greece,Southern Europe,Europe,International,4,3879.53,0,3879.53,0
+Canada,North America,North America,International,5,3115.44,0,3115.44,0
+Malta,Southern Europe,Europe,International,5,2070.59,59.309999999999995,2011.28,0
+United Arab Emirates,Middle East,Asia,International,2,1864.78,0,1864.78,0
+Lebanon,Middle East,Asia,International,1,1693.88,0,1693.88,0
+Lithuania,Northern Europe,Europe,International,4,1661.06,0,1661.06,0
+European Community,European Community Group,Europe,International,3,1159.25,8.5,1150.75,0
+Brazil,South America,South America,International,1,1143.6,0,1143.6,0
+USA,North America,North America,International,3,2695.15,1579.51,1115.64,0
+RSA,Southern Africa,Africa,International,1,1002.31,0,1002.31,0
+Czech Republic,Eastern Europe,Europe,International,2,786.74,115.02,671.72,0
+Bahrain,Middle East,Asia,International,3,754.14,205.74,548.4,0.0
+Saudi Arabia,Middle East,Asia,International,1,145.92,14.75,131.17,0

@@ -1,0 +1,65 @@
+{
+  "project": "Gift Galore BIDM - Stage 5 RFM",
+  "input_file": "customer_rfm.csv",
+  "input_sha256": "91912677001cbad174cd8d93df786eef1aa0bb139af2b52fe402dcb16b51bf80",
+  "customers": 4293,
+  "negative_MonetaryNetGBP_retained": 2,
+  "zero_MonetaryNetGBP_retained": 11,
+  "split": {
+    "protocol": "customer-level unsupervised train/validation",
+    "train_fraction": 0.8,
+    "validation_fraction": 0.2,
+    "random_state": 42,
+    "train_rows": 3434,
+    "validation_rows": 859,
+    "overlap": false
+  },
+  "candidates": {
+    "candidate_A_core_rfm": [
+      "RecencyDays",
+      "FrequencyInvoices_log1p",
+      "MonetaryNetGBP_signed_log1p"
+    ],
+    "candidate_B_rfm_behavior": [
+      "RecencyDays",
+      "FrequencyInvoices_log1p",
+      "MonetaryNetGBP_signed_log1p",
+      "CategoryBreadth",
+      "MeanBasketSKUs_log1p"
+    ]
+  },
+  "transformations": {
+    "RecencyDays": "raw",
+    "FrequencyInvoices": "log1p(x)",
+    "MonetaryNetGBP": "sign(x) * log1p(abs(x)); raw column preserved",
+    "CategoryBreadth": "raw",
+    "MeanBasketSKUs": "log1p(x)"
+  },
+  "scalers": [
+    "StandardScaler",
+    "RobustScaler"
+  ],
+  "scaler_rule": "Fit on training rows only; apply unchanged to validation rows.",
+  "CustomerKey": "Retained only for joining; excluded from model inputs.",
+  "versions": {
+    "python": "3.14.5",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "scikit_learn": "1.9.1"
+  },
+  "generated_at_utc": "2026-12-07T05:14:36.360812+00:00",
+  "generated_files": [
+    "train_candidate_A_core_rfm_standard.csv",
+    "validation_candidate_A_core_rfm_standard.csv",
+    "scalers/candidate_A_core_rfm_standard_scaler.joblib",
+    "train_candidate_A_core_rfm_robust.csv",
+    "validation_candidate_A_core_rfm_robust.csv",
+    "scalers/candidate_A_core_rfm_robust_scaler.joblib",
+    "train_candidate_B_rfm_behavior_standard.csv",
+    "validation_candidate_B_rfm_behavior_standard.csv",
+    "scalers/candidate_B_rfm_behavior_standard_scaler.joblib",
+    "train_candidate_B_rfm_behavior_robust.csv",
+    "validation_candidate_B_rfm_behavior_robust.csv",
+    "scalers/candidate_B_rfm_behavior_robust_scaler.joblib"
+  ]
+}

@@ -1,0 +1,3 @@
+population,transactions,invoice_sku_pairs,unique_products
+primary_all_transactions,18957,492911,3796
+sensitivity_excluding_bulk_invoices,18956,492910,3796

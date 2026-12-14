@@ -1,0 +1,22 @@
+{
+  "input_file": "basket_invoice_sku.csv",
+  "input_sha256": "d1bb23e835baf16881838f62d90f1cd7ee06c8a4bcb910a9ff1ffd7c84dd0c9a",
+  "rows": 492911,
+  "transactions": 18957,
+  "unique_stockcodes": 3796,
+  "unique_productkeys": 3796,
+  "observed_categories": 14,
+  "missing_values": 0,
+  "duplicate_invoice_stockcode_pairs": 0,
+  "bulk_invoice_ids": [
+    541431
+  ],
+  "exbulk_transaction_count": 18956,
+  "timestamp_variance_invoice_count": 42,
+  "support_levels_to_test": [
+    0.005,
+    0.01,
+    0.015
+  ],
+  "transaction_definition": "one InvoiceNo = one transaction; distinct StockCode = one item"
+}

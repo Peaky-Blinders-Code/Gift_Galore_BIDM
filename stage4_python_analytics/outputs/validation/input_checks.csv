@@ -1,0 +1,20 @@
+﻿check,status,actual,expected
+SQLite integrity_check,PASS,['ok'],['ok']
+Foreign-key integrity,PASS,0,0
+Required table objects,PASS,"[('Dim_Customer', 'table'), ('Dim_Date', 'table'), ('Dim_Geography', 'table'), ('Dim_Product', 'table'), ('Fact_Sales', 'table')]",5 required tables; no views in verified baseline
+Exact baseline schema and primary keys,PASS,"{'columns': {'Dim_Customer': ['CustomerKey', 'CustomerID', 'IdentificationStatus'], 'Dim_Date': ['DateKey', 'FullDate', 'Year', 'Quarter', 'MonthNumber', 'MonthName', 'YearMonth', 'DayOfMonth', 'DayName', 'IsWeekend', 'Season', 'CohortPeriod'], 'Dim_Geography': ['CountryKey', 'Country', 'Region', 'Continent', 'MarketScope'], 'Dim_Product': ['ProductKey', 'StockCode', 'Description', 'ProductCategory', 'Is_Merchandise'], 'Fact_Sales': ['SalesKey', 'DateKey', 'CustomerKey', 'ProductKey', 'CountryKey', 'InvoiceNo', 'InvoiceTimestamp', 'HourOfDay', 'Quantity', 'UnitPrice', 'LineTotal', 'TransactionType', 'Is_Merchandise', 'Is_In_Window', 'Is_Bulk_Pair']}, 'primary_keys': {'Dim_Customer': ['CustomerKey'], 'Dim_Date': ['DateKey'], 'Dim_Geography': ['CountryKey'], 'Dim_Product': ['ProductKey'], 'Fact_Sales': ['SalesKey']}}","{'columns': {'Fact_Sales': ['SalesKey', 'DateKey', 'CustomerKey', 'ProductKey', 'CountryKey', 'InvoiceNo', 'InvoiceTimestamp', 'HourOfDay', 'Quantity', 'UnitPrice', 'LineTotal', 'TransactionType', 'Is_Merchandise', 'Is_In_Window', 'Is_Bulk_Pair'], 'Dim_Date': ['DateKey', 'FullDate', 'Year', 'Quarter', 'MonthNumber', 'MonthName', 'YearMonth', 'DayOfMonth', 'DayName', 'IsWeekend', 'Season', 'CohortPeriod'], 'Dim_Customer': ['CustomerKey', 'CustomerID', 'IdentificationStatus'], 'Dim_Product': ['ProductKey', 'StockCode', 'Description', 'ProductCategory', 'Is_Merchandise'], 'Dim_Geography': ['CountryKey', 'Country', 'Region', 'Continent', 'MarketScope']}, 'primary_keys': {'Fact_Sales': ['SalesKey'], 'Dim_Date': ['DateKey'], 'Dim_Customer': ['CustomerKey'], 'Dim_Product': ['ProductKey'], 'Dim_Geography': ['CountryKey']}}"
+Four fact-to-dimension foreign keys,PASS,4,4
+Row count Fact_Sales,PASS,536641,536641
+Row count Dim_Date,PASS,305,305
+Row count Dim_Customer,PASS,4373,4373
+Row count Dim_Product,PASS,3958,3958
+Row count Dim_Geography,PASS,38,38
+Source date coverage,PASS,"['2010-12-01 08:26:00', '2011-12-09 12:50:00', '2010-12-01 08:26:00', '2011-11-30 17:42:00']",2010-12-01 to 2011-12-09; in-window ends 2011-11-30
+Transaction type domain/counts,PASS,"{'Adjustment': 2513, 'Cancellation': 9251, 'Valid Sale': 524877}","{'Valid Sale': 524877, 'Cancellation': 9251, 'Adjustment': 2513}"
+Merchandise flag counts,PASS,"{0: 2944, 1: 533697}","{0: 2944, 1: 533697}"
+Fact grain SalesKey uniqueness,PASS,0,0
+Binary flag domains,PASS,0,0
+In-window merchandise scope,PASS,508544,508544
+Canonical SKU and merchandise category counts,PASS,"{'canonical_stockcodes': 3958, 'merchandise_categories': 15}","{'canonical_stockcodes': 3958, 'merchandise_categories': 15}"
+Eligible registered full-window buyers,PASS,4293,4293
+Eligible Dec-Aug non-return cohort,PASS,3314,3314

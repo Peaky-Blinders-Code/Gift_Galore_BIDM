@@ -1,0 +1,62 @@
+GIFT GALORE - THREE-ITEM ASSOCIATION RESULTS
+============================================================
+
+Algorithm: FP-Growth
+Maximum Itemset Length: 3
+Primary Population: All transactions
+Main Support: 1.0%
+Conservative Support: 1.5%
+Exploratory Support: 0.5% on primary population
+
+Rule types:
+1 -> 2: One product predicts the co-occurrence of two products.
+2 -> 1: Two products predict the co-occurrence of a third.
+
+All rules are associations, not causal effects.
+
+EXPERIMENT SUMMARY:
+
+primary_all | Support=0.5%
+Frequent three-itemsets: 4,611
+Directed three-item rules: 27,666
+Confidence >= 50%, Lift > 1: 6,862
+
+primary_all | Support=1.0%
+Frequent three-itemsets: 262
+Directed three-item rules: 1,572
+Confidence >= 50%, Lift > 1: 555
+
+primary_all | Support=1.5%
+Frequent three-itemsets: 40
+Directed three-item rules: 240
+Confidence >= 50%, Lift > 1: 110
+
+excluding_bulk | Support=1.0%
+Frequent three-itemsets: 262
+Directed three-item rules: 1,572
+Confidence >= 50%, Lift > 1: 555
+
+excluding_bulk | Support=1.5%
+Frequent three-itemsets: 40
+Directed three-item rules: 240
+Confidence >= 50%, Lift > 1: 110
+
+excluding_largest_basket | Support=1.0%
+Frequent three-itemsets: 252
+Directed three-item rules: 1,512
+Confidence >= 50%, Lift > 1: 532
+
+excluding_largest_basket | Support=1.5%
+Frequent three-itemsets: 39
+Directed three-item rules: 234
+Confidence >= 50%, Lift > 1: 107
+
+excluding_bulk_and_largest | Support=1.0%
+Frequent three-itemsets: 252
+Directed three-item rules: 1,512
+Confidence >= 50%, Lift > 1: 532
+
+excluding_bulk_and_largest | Support=1.5%
+Frequent three-itemsets: 39
+Directed three-item rules: 234
+Confidence >= 50%, Lift > 1: 107

@@ -1,0 +1,26 @@
+GIFT GALORE - FINAL ASSOCIATION RULE SELECTION
+=================================================================
+
+Stability means the rule appears AND meets the same
+support-count, confidence, and lift thresholds in all four populations.
+
+Strict: Confidence >= 0.50 and Lift > 1.
+Strong: Confidence >= 0.70 and Lift > 5.
+
+Pairwise strict stable at 1%: 242
+Pairwise strong stable at 1%: 56
+Three-item strict stable at 1%: 532
+Three-item strong stable at 1%: 156
+
+All 2->1 rules at 1%: 786
+Positive confidence improvement: 774
+Improvement of at least 10 percentage points: 419
+Stable strong 2->1 rules: 148
+Stable strong 2->1 rules with at least 10 percentage points improvement: 100
+Stable strong 1->2 rules: 8
+
+Incremental measures are descriptive comparisons,
+not causal effects.
+
+Previous presence-only stability counts are superseded
+by this threshold-based audit.

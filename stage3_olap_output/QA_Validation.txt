@@ -1,0 +1,65 @@
+STAGE 3 QA VALIDATION
+
+Scoped fact rows: 508,544
+Merchandise categories in Dim_Product: 15 (+ Non-Merchandise / Fees = 16 total)
+Pivot categories: 15
+Dice table rows: 261 (top five seasonal international categories; under 300-row guidance)
+K3 all-lines leakage: 6.89% = absolute in-window cancellation value across all product codes / gross valid-sale value across all product codes; Adjustment excluded
+K3 merchandise leakage: 3.13% = absolute in-window merchandise cancellation value / gross in-window merchandise Valid Sale value
+K3 ex-bulk merchandise leakage: 2.35% with Is_Bulk_Pair = 0 in numerator and denominator
+K4 AOV: gross valid merchandise sales / distinct valid merchandise sales invoices = GBP 508.14
+K5 repeat: 2742/4293 eligible registered customers with 2+ / 1+ in-window valid merchandise purchase invoices = 63.87%
+K8 <=5 SKU share: 4168.0/18957.0 valid merchandise invoices = 21.99%
+K8 single-SKU share: 1442.0/18957.0 valid merchandise invoices = 7.61%
+KPI evidence ledger: PASS | 23 rows; Formula_Definition, Numerator, Denominator, Population_Scope, and Unit populated (N/A used for non-ratio distribution statistics)
+
+Required file checks:
+PASS | stage3_olap_queries.py | 37596 bytes
+PASS | stage3_olap_queries.sql | 23330 bytes
+PASS | Stage3_OLAP_Report.pdf | 1400359 bytes
+PASS | tables/01_olap_rollup_geography.csv | 5808 bytes
+PASS | tables/02_olap_rollup_time.csv | 1944 bytes
+PASS | tables/03_olap_drilldown_peak_hours.csv | 11830 bytes
+PASS | tables/04_olap_slice_buyer_type.csv | 321 bytes
+PASS | tables/05_olap_dice_intl_seasonal.csv | 18781 bytes
+PASS | tables/06_olap_pivot_category_season.csv | 1235 bytes
+PASS | tables/07_olap_pivot_cohort_retention.csv | 157 bytes
+PASS | tables/08_olap_kpi_reconciliation.csv | 7559 bytes
+PASS | tables/09_olap_k10_market_concentration.csv | 299 bytes
+PASS | charts/01_monthly_revenue_and_return_trend.png | 239996 bytes
+PASS | charts/02_order_heatmap_day_by_hour.png | 121710 bytes
+PASS | charts/03_category_by_season_stacked.png | 247029 bytes
+PASS | charts/04_international_pareto_by_country.png | 254016 bytes
+PASS | charts/05_bulk_pair_sensitivity_comparison.png | 162667 bytes
+
+KPI statuses:
+K1: Reconciled | target=9330918.6 | value=9330918.6
+K2: Reconciled | target=17.33 | value=17.33
+K3_AllLines: Reconciled | target=6.89 | value=6.89
+K3: Reconciled | target=3.13 | value=3.13
+K4: Reconciled | target=508.14 | value=508.14
+K5: Reconciled | target=63.87 | value=63.87
+K6_Median: Reconciled | target=632.04 | value=632.04
+K6_P95: Reconciled | target=5536.46 | value=5536.46
+K6_P99: Reconciled | target=16668.93 | value=16668.93
+K7: Reconciled | target=43.69 | value=43.69
+K8_Mean: Reconciled | target=26.0 | value=26.0
+K8_Median: Reconciled | target=15.0 | value=15.0
+K8_UpTo5SKU: Reconciled | target=21.99 | value=21.99
+K8_SingleSKU: Reconciled | target=7.61 | value=7.61
+K9: Reconciled | target=15.47 | value=15.47
+K10_NL_Top1: Reconciled | target=98.3 | value=98.3
+K10_AU_Top1: Reconciled | target=90.3 | value=90.3
+K10_IE_Top3: Reconciled | target=95.1 | value=95.1
+K10_DE_Top1: Reconciled | target=7.4 | value=7.4
+K10_FR_Top1: Reconciled | target=10.6 | value=10.6
+K10_UK_Unid: Reconciled | target=17.47 | value=17.47
+K10_IE_Unid: Reconciled | target=4.9 | value=4.9
+K10_FR_Unid: Reconciled | target=0.39 | value=0.39
+
+Chart DPI metadata:
+01_monthly_revenue_and_return_trend.png: (299.9994, 299.9994)
+02_order_heatmap_day_by_hour.png: (299.9994, 299.9994)
+03_category_by_season_stacked.png: (299.9994, 299.9994)
+04_international_pareto_by_country.png: (299.9994, 299.9994)
+05_bulk_pair_sensitivity_comparison.png: (299.9994, 299.9994)

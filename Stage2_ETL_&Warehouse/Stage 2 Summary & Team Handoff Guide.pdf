@@ -1,0 +1,2040 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Catalog
+/PageMode /UseNone
+/Pages 2 0 R
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 3
+/Kids [ 3 0 R 10 0 R 15 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Page
+/Contents 4 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+>>
+endobj
+4 0 obj
+<<
+/Length 9239
+>>
+stream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+1 0 0 1 48.51969 784.2047 cm
+q
+BT
+1 0 0 1 0 3 Tm
+12 TL
+/F2 9 Tf
+0.113725 0.305882 0.847059 rg
+(BUSINESS INTELLIGENCE \046 DATA MINING \050BIDM\051 \227 STAGE 02 TEAM HANDOFF SUMMARY \050v2\0561\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48.51969 738.2047 cm
+q
+BT
+1 0 0 1 0 26 Tm
+22 TL
+/F2 18 Tf
+0.058824 0.090196 0.164706 rg
+(Data Warehouse \046 ETL Execution Summary \050Rules) Tj
+T*
+(D1\226D14\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48.51969 684.2047 cm
+q
+BT
+1 0 0 1 0 39.5 Tm
+12 TL
+/F2 8.5 Tf
+0.117647 0.160784 0.231373 rg
+(Enterprise Context\072) Tj
+/F1 8.5 Tf
+( Gift\055Galore \050UK \046 International E\055Commerce\051 \174 ) Tj
+/F2 8.5 Tf
+(Deliverables\072) Tj
+/F1 8.5 Tf
+( gift\137galore\137dw\056db \053 schema\137ddl\056sql \053 5 Star) Tj
+T*
+(Schema CSVs \053 Audit Logs) Tj
+T*
+/F2 8.5 Tf
+(Source Volume\072) Tj
+/F1 8.5 Tf
+( 541\054909 Raw Rows ) Tj
+/F3 8.5 Tf
+12 TL
+(\256) Tj
+/F1 8.5 Tf
+12 TL
+( 536\054641 Warehouse Rows \174 ) Tj
+/F2 8.5 Tf
+(Status\072) Tj
+/F1 8.5 Tf
+( Reconciled 100\045 against Stage 1 v3\0560 \050K1\226K10\051 \227) Tj
+T*
+(Cleared for Stage 3\053) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48.51969 670.0315 cm
+Q
+q
+1 0 0 1 48.51969 628.0315 cm
+q
+BT
+1 0 0 1 0 27.5 Tm
+-0.104539 Tw
+12 TL
+/F1 8.5 Tf
+0.117647 0.160784 0.231373 rg
+(In Stage 2\054 the raw UCI Online Retail dataset \050541\054909 records\051 was cleaned\054 standardized\054 and loaded into a relational Star Schema) Tj
+T*
+0 Tw
+(Data Warehouse \050) Tj
+/F2 8.5 Tf
+(gift\137galore\137dw\056db) Tj
+/F1 8.5 Tf
+(\051 alongside five clean Star Schema CSV tables\054 SQL DDL \050) Tj
+/F2 8.5 Tf
+(schema\137ddl\056sql) Tj
+/F1 8.5 Tf
+(\051\054 and four) Tj
+T*
+(governance\057audit CSVs\056 Every transformation strictly follows Stage 1 Governance Rules D1\226D14\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 48.51969 616.6929 cm
+Q
+q
+1 0 0 1 48.51969 590.6929 cm
+q
+BT
+1 0 0 1 0 6.5 Tm
+18 TL
+/F2 11.5 Tf
+0.090196 0.196078 0.301961 rg
+(1\056 Step\055by\055Step Summary of ETL Actions \046 Governance Rules) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 42.51969 262.6929 cm
+q
+0.090196 0.196078 0.301961 rg
+n
+0 324 510.2362 -18 re
+f*
+1 1 1 rg
+n
+0 306 510.2362 -38 re
+f*
+0.972549 0.980392 0.988235 rg
+n
+0 268 510.2362 -58 re
+f*
+1 1 1 rg
+n
+0 210 510.2362 -38 re
+f*
+0.972549 0.980392 0.988235 rg
+n
+0 172 510.2362 -48 re
+f*
+1 1 1 rg
+n
+0 124 510.2362 -38 re
+f*
+0.972549 0.980392 0.988235 rg
+n
+0 86 510.2362 -48 re
+f*
+1 1 1 rg
+n
+0 38 510.2362 -38 re
+f*
+1 1 1 rg
+BT
+/F2 8 Tf
+10 TL
+ET
+q
+1 0 0 1 6 310 cm
+q
+BT
+1 0 0 1 0 2.2 Tm
+10 TL
+/F2 7.8 Tf
+1 1 1 rg
+(ETL Step \046 Rule) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 133.5591 310 cm
+q
+BT
+1 0 0 1 0 2.2 Tm
+10 TL
+/F2 7.8 Tf
+1 1 1 rg
+(What Was Executed \046 Why It Matters for Downstream Analysis) Tj
+T*
+ET
+Q
+Q
+0 0 0 rg
+BT
+/F1 8 Tf
+10 TL
+ET
+q
+1 0 0 1 6 272 cm
+q
+BT
+1 0 0 1 0 22.2 Tm
+10 TL
+/F2 7.8 Tf
+0.117647 0.160784 0.231373 rg
+(Step 1\072 Deduplication \046) Tj
+T*
+(Retention) Tj
+/F1 7.8 Tf
+T*
+(\050Rules D1 \046 D2\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 133.5591 272 cm
+q
+BT
+1 0 0 1 0 22.2 Tm
+10 TL
+/F1 7.8 Tf
+0.117647 0.160784 0.231373 rg
+(Removed ) Tj
+/F2 7.8 Tf
+(5\054268) Tj
+/F1 7.8 Tf
+( exact duplicate rows across all 8 original columns\054 retaining ) Tj
+/F2 7.8 Tf
+(536\054641) Tj
+/F1 7.8 Tf
+( unique transaction) Tj
+T*
+(lines\056 Under Rule D1 \050Zero\055Deletion\051\054 zero rows were dropped afterward for missing CustomerID\054 negative) Tj
+T*
+(quantities\054 zero prices\054 fees\054 or December 2011 dates\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 234 cm
+q
+BT
+1 0 0 1 0 22.2 Tm
+10 TL
+/F2 7.8 Tf
+0.117647 0.160784 0.231373 rg
+(Step 2\072 Text\054 SKU \046 Category) Tj
+T*
+(Standardization) Tj
+/F1 7.8 Tf
+T*
+(\050Rule D10\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 133.5591 214 cm
+q
+BT
+1 0 0 1 0 42.2 Tm
+10 TL
+/F1 7.8 Tf
+0.117647 0.160784 0.231373 rg
+(Trimmed whitespace and uppercased ) Tj
+/F2 7.8 Tf
+(InvoiceNo) Tj
+/F1 7.8 Tf
+( and ) Tj
+/F2 7.8 Tf
+(StockCode) Tj
+/F1 7.8 Tf
+(\054 collapsing 4\054070 raw case\055variant codes) Tj
+T*
+(into ) Tj
+/F2 7.8 Tf
+(3\054958) Tj
+/F1 7.8 Tf
+( canonical StockCodes in ) Tj
+/F2 7.8 Tf
+(Dim\137Product) Tj
+/F1 7.8 Tf
+(\056 Assigned each SKU its modal valid description \050) Tj
+/F4 7.8 Tf
+(No) Tj
+T*
+(Description) Tj
+/F1 7.8 Tf
+( where blank\051 and mapped all SKUs into ) Tj
+/F2 7.8 Tf
+(16 categories) Tj
+/F1 7.8 Tf
+(\072 ) Tj
+/F2 7.8 Tf
+(15 merchandise categories) Tj
+/F1 7.8 Tf
+( \05014) Tj
+T*
+(giftware themes \053 ) Tj
+/F4 7.8 Tf
+(Unclassified Merchandise) Tj
+/F1 7.8 Tf
+(\051 and ) Tj
+/F2 7.8 Tf
+(1 non\055merchandise category) Tj
+/F1 7.8 Tf
+( \050) Tj
+/F4 7.8 Tf
+(Non\055Merchandise \057) Tj
+T*
+(Fees) Tj
+/F1 7.8 Tf
+(\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 176 cm
+q
+BT
+1 0 0 1 0 22.2 Tm
+10 TL
+/F2 7.8 Tf
+0.117647 0.160784 0.231373 rg
+(Step 3\072 Transaction) Tj
+T*
+(Classification) Tj
+/F1 7.8 Tf
+T*
+(\050Rule D3\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 133.5591 176 cm
+q
+BT
+1 0 0 1 0 22.2 Tm
+10 TL
+/F1 7.8 Tf
+0.117647 0.160784 0.231373 rg
+(Classified every line in ) Tj
+/F2 7.8 Tf
+(Fact\137Sales\056TransactionType) Tj
+/F1 7.8 Tf
+( into three mutually exclusive groups\072 ) Tj
+/F2 7.8 Tf
+(Cancellation) Tj
+/F1 7.8 Tf
+T*
+(\0509\054251 rows\072 \047C\047\055prefixed invoices\051\054 ) Tj
+/F2 7.8 Tf
+(Adjustment) Tj
+/F1 7.8 Tf
+( \0502\054513 rows\072 \047A\047\055prefixed bad debts A563185\226A563187\054) Tj
+T*
+(Quantity ) Tj
+/F3 7.8 Tf
+10 TL
+(\243) Tj
+/F1 7.8 Tf
+10 TL
+( 0\054 or UnitPrice ) Tj
+/F3 7.8 Tf
+10 TL
+(\243) Tj
+/F1 7.8 Tf
+10 TL
+( 0\051\054 and ) Tj
+/F2 7.8 Tf
+(Valid Sale) Tj
+/F1 7.8 Tf
+( \050524\054877 rows\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 148 cm
+q
+BT
+1 0 0 1 0 12.2 Tm
+10 TL
+/F2 7.8 Tf
+0.117647 0.160784 0.231373 rg
+(Step 4\072 Merchandise Filtering) Tj
+/F1 7.8 Tf
+T*
+(\050Rule D4 \057 D04\055R1\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 133.5591 128 cm
+q
+BT
+1 0 0 1 0 32.2 Tm
+10 TL
+/F1 7.8 Tf
+0.117647 0.160784 0.231373 rg
+(Flagged physical gift products with ) Tj
+/F2 7.8 Tf
+(Is\137Merchandise \075 1) Tj
+/F1 7.8 Tf
+( \0505\055digit SKUs ) Tj
+/F2 7.8 Tf
+(\136\1330\0559\135\1735\175\133A\055Z0\0559\135\052\044) Tj
+/F1 7.8 Tf
+( plus all 16) Tj
+T*
+(reviewed ) Tj
+/F2 7.8 Tf
+(DCGS\052) Tj
+/F1 7.8 Tf
+( gift codes ) Tj
+/F2 7.8 Tf
+(\136DCGS\133A\055Z0\0559\135\053\044) Tj
+/F1 7.8 Tf
+(\054 including ) Tj
+/F4 7.8 Tf
+(DCGSSBOY) Tj
+/F1 7.8 Tf
+( and ) Tj
+/F4 7.8 Tf
+(DCGSSGIRL) Tj
+/F1 7.8 Tf
+(\051\056 Tagged exactly) Tj
+T*
+/F2 7.8 Tf
+(2\054944) Tj
+/F1 7.8 Tf
+( non\055merchandise rows \050POST\054 DOT\054 M\054 D\054 C2\054 BANK CHARGES\054 AMAZONFEE\054 S\054 B\054 CRUK\054) Tj
+T*
+(PADS\054 GIFT\1370001\137\052\051 with ) Tj
+/F2 7.8 Tf
+(Is\137Merchandise \075 0) Tj
+/F1 7.8 Tf
+(\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 90 cm
+q
+BT
+1 0 0 1 0 22.2 Tm
+10 TL
+/F2 7.8 Tf
+0.117647 0.160784 0.231373 rg
+(Step 5\072 Time Window \046 Bulk) Tj
+T*
+(Pairs) Tj
+/F1 7.8 Tf
+T*
+(\050Rules D6 \046 D9\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 133.5591 90 cm
+q
+BT
+1 0 0 1 0 22.2 Tm
+10 TL
+/F2 7.8 Tf
+0.117647 0.160784 0.231373 rg
+(Is\137In\137Window \075 1) Tj
+/F1 7.8 Tf
+( for the 12 full months \0502010\05512\05501 to 2011\05511\05530\051 and 0 for partial Dec 2011) Tj
+T*
+(\0502011\05512\05501 to 2011\05512\05509\051\056 ) Tj
+/F2 7.8 Tf
+(Is\137Bulk\137Pair \075 1) Tj
+/F1 7.8 Tf
+( flags 541431\057C541433 \050\24377\054183\05660\054 Jan 2011\051 and) Tj
+T*
+(581483\057C581484 \050\243168\054469\05660\054 Dec 2011\051 for sensitivity toggles\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 52 cm
+q
+BT
+1 0 0 1 0 22.2 Tm
+-0.040436 Tw
+10 TL
+/F2 7.8 Tf
+0.117647 0.160784 0.231373 rg
+(Step 6\072 Customer \046 Geography) Tj
+T*
+0 Tw
+(Keys) Tj
+/F1 7.8 Tf
+T*
+(\050Rules D5\054 D10\054 D11\054 K9\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 133.5591 42 cm
+q
+BT
+1 0 0 1 0 32.2 Tm
+10 TL
+/F2 7.8 Tf
+0.117647 0.160784 0.231373 rg
+(Dim\137Customer\072) Tj
+/F1 7.8 Tf
+( Mapped 135\054037 missing\055ID rows to ) Tj
+/F2 7.8 Tf
+(CustomerKey \075 \0551 \050Unidentified\051) Tj
+/F1 7.8 Tf
+( and assigned) Tj
+T*
+(keys 1\056\0564\054372 to registered buyers \0504\054373 total rows\051\056 ) Tj
+/F2 7.8 Tf
+(Dim\137Geography\072) Tj
+/F1 7.8 Tf
+( Mapped all 38 countries into) Tj
+T*
+(Country ) Tj
+/F3 7.8 Tf
+10 TL
+(\256) Tj
+/F1 7.8 Tf
+10 TL
+( Region \05013 sub\055regions \053 Unspecified\051 ) Tj
+/F3 7.8 Tf
+10 TL
+(\256) Tj
+/F1 7.8 Tf
+10 TL
+( Continent \0507 \053 Unspecified\051 ) Tj
+/F3 7.8 Tf
+10 TL
+(\256) Tj
+/F1 7.8 Tf
+10 TL
+( MarketScope\054 isolating) Tj
+T*
+(Unspecified from International\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 4 cm
+q
+BT
+1 0 0 1 0 22.2 Tm
+10 TL
+/F2 7.8 Tf
+0.117647 0.160784 0.231373 rg
+(Step 7\072 Calendar \046 Cohort) Tj
+T*
+(Tags) Tj
+/F1 7.8 Tf
+T*
+(\050Rules D7 \046 D8\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 133.5591 14 cm
+q
+BT
+1 0 0 1 0 12.2 Tm
+10 TL
+/F1 7.8 Tf
+0.117647 0.160784 0.231373 rg
+(Built ) Tj
+/F2 7.8 Tf
+(Dim\137Date) Tj
+/F1 7.8 Tf
+( \050305 days\051 with Year\054 Quarter\054 Season\054 MonthNumber\054 MonthName\054 YearMonth\054 FullDate\054) Tj
+T*
+(IsWeekend\054 and CohortPeriod \050) Tj
+/F4 7.8 Tf
+(Dec\055Aug Active) Tj
+/F1 7.8 Tf
+(\054 ) Tj
+/F4 7.8 Tf
+(Sep\055Nov Label) Tj
+/F1 7.8 Tf
+(\054 ) Tj
+/F4 7.8 Tf
+(Out\055of\055Window) Tj
+/F1 7.8 Tf
+(\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 J
+1 j
+0.796078 0.835294 0.882353 RG
+0.35 w
+n
+0 324 m
+510.2362 324 l
+S
+n
+0 0 m
+510.2362 0 l
+S
+n
+0 0 m
+0 324 l
+S
+n
+510.2362 0 m
+510.2362 324 l
+S
+n
+0 306 m
+510.2362 306 l
+S
+n
+0 268 m
+510.2362 268 l
+S
+n
+0 210 m
+510.2362 210 l
+S
+n
+0 172 m
+510.2362 172 l
+S
+n
+0 124 m
+510.2362 124 l
+S
+n
+0 86 m
+510.2362 86 l
+S
+n
+0 38 m
+510.2362 38 l
+S
+n
+127.5591 0 m
+127.5591 324 l
+S
+Q
+Q
+Q
+
+endstream
+endobj
+5 0 obj
+<<
+/F1 6 0 R
+/F2 7 0 R
+/F3 8 0 R
+/F4 9 0 R
+>>
+endobj
+6 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Symbol
+/Name /F3
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F4
+>>
+endobj
+10 0 obj
+<<
+/Type /Page
+/Contents 19 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font <<
+/F2 7 0 R
+/F1 6 0 R
+/F3 8 0 R
+/helv 14 0 R
+>>
+>>
+/Rotate 0
+/Trans <<
+>>
+/Annots [ ]
+>>
+endobj
+11 0 obj
+<<
+/Filter /FlateDecode
+/Length 2195
+>>
+stream
+xú•X˚S€H˛W˙~ !ª≤2=/è*ÇIñ#Œ¶ˆä*JHcP"Ké$„cÎ˛¯˚f$Ÿ20ú]`Õ£˚ÎÈ◊tÎ˝"N_NN`ª<ÙBÚ˝¿ÃÒ)ûêÕBÜI≤Òè˘ŸR9ïóÙaÙ˙£ ŒmóFcpÙ√ê∂ÖMßuT“i|•&ç¢ãLU4TYz≠Jïº˝†Ω}Ú◊>∫h—›`#t–πúŸBzÇ<†R—¯7∞“ﬂfáÙv»ná˙¬uB¸LÜBˇB∫-çd=±é+Îp‰8è0uΩu‰)Çu$Kçzƒ}—h:NOõû„3oiCﬂ
+[õ—k˙òf™gØÖº}√qÿ0óx>⁄I1ØEÒ€wÿˇÅr\¶ì®º°ìG{AÍÜvãl6…≈Ü"]«ÄrÓFÉ¡.$óæ| Ùc◊Áß†¬Ã˜^5nÑ≈Ôbπ“≥<á?
+¥–§|*Pá¥ü_i¨Yö+∫,£4G»ÎCj•ûmúΩ≤h’
+cãvgU]LTi«eëÃ‚∫Y(fy]ﬁòÁñÂQai˘‚äı°FÈDUu4ôZÙG1+øåáàæŒ¢ºNk<}À”éïEü!‘®®£Ã¢QÂ,ê˘Ëfäµ˝Í¸PïÒUî'i•‘Ë7ÄTÁ˚˘˘˜4OäπŸÙañ˝<?é““~LõÓ=œ7ÜÈ‰\+isœÿiçgHÊnÓÏâ |qû∆‡pÄø9<µ|úeô^±Ë/ï∆fe≠pX‰ı’—lr±DìvõﬁÚX¸À∏YÄo›4õ˜´ÔJ˝Tyb—©ä™"˙–◊∏ª≈UQ÷«™LãDOgØ60f<ﬂñùüolœç¿÷ò”±∞æ±Aüã“[Ëo¿Èùé≤D!‚∆©Jﬁ∑m-â¿¬â∫L´ZﬂÓFı-Â˛j	‚HG!ÍÇzVis∏ô√gœ7Gõi6∂∆FXÎÇÀ
+›`ckxOD·ÀÎkô8OÎ"˛π[$
+öúMß»hQ•yQN¢,˝[%4.ã	9√ô hN◊Qô"SV⁄8ì"â2TcU\¶Smì[a÷‚Ï"d/ãRõûª4Y&Mäõï5›ÔtT‰É^F’%ÉRg5’n`kG<ﬂ÷üTÅkhzu≥±µ7B[gÌÕM-ü±0uˇ^lü-b0&O9Ç
+I3*™˙4.¶⁄ÜÖæ"”èﬂp√˚9B27Åìø^µÛ∑ºö™ÿÑÚF°»üYÌÃí¥FΩ5~6Â‰
+°Á÷A4ﬁß≥”af™Lsû$ô]˝BµÒ∑*ãÛ©.BŒ{Òr≠ÍΩ∑k⁄Ñö˛’€qu„y@==¯¶ÉËæ#ÿ~€“!Ñ5]Å§ìO8◊ø˜ùíKsjö§…≤O–√åN≥ﬁ4ÎM≤≈¶ﬁÚZ∫ΩÍ/`ÿ.»U
+ŸÒ◊≠S√fÔÕc‘Lª+¬ª∞X¡,ò5~£±ÉNZÓçµÕj7Ë´£’Óä¢Ô4©]ãÏ‚âId∆Áµ»“¶?Qôt◊"}BN≠Ë8™*$Ô∫}æT$G±§t«2[uÁµ9é∑îË1g:Åøïh'À®æ*ïBe
+fHM;q¨¶uî«™ïp⁄H»€¢ËuU∑¬r∫ñ6˚gÁÎ&Bﬁ˙c¡ﬁè~h¥à€ö6üÈ¶œîÍ >{•ÈzrmS€À–<*’U1√ÕR¢I¥(¥ÑÀÈÂÓÀv,,∏ÅâºÅâ©≈tË8î„rÍﬂ\zÕnk˛5≤Ωu|è˚éÁ
+&Ö`"p.\ÊÑæÃπêP≤˛/ôeÙ~E‹∑Õê%ÇEçz,ıá·7I îÙ0b~lväfß∂	VÆÜ√o,Ö‘1Õƒÿ¨ÜÉã}·ÇZ∂‘¥|A+'Wè<◊D‚	ﬂıbÔ¢GÈ,$t%3Rq='Çv∆¡ì·˚VC˜Úq[	<#C È‹≈ög§qÃIB-´ÔyÙ–ûH|Êªæ§@—R+ZsG2√,‘6|ùƒs±[ÀÈiÂ©úF'.”˙hŒ Î÷É€≠áfùc.œú¥ë•ë—oÂwå¸ˆ/ÂÙZ´ÅÌCÂ$W∑È°v|◊§f∏ØqXπÄHÆ∫ƒvªQp;∑,‚qáx|WÛÈ D’Ã]€Ò∑Ù>¸ééT}• ŒZQ]LQqáÅ-AºÉz∫DeQ»ÙD◊∂ÓÌüÏôùíB◊Êÿ˘I°ÃoZrﬂv0˜±4‹L!gz[¶B†äy‚æ¡"√ ±C∂$ T∏’ñÎ¶	f	vˇ÷h˙oÍWÉÊÓ_›¬rB—è⁄€QJÌï®;7nq$˛iQ•uz≠ø⁄û_oôMm”)$÷,ì©¢∏,™ä∫ÀîÆ+õ∏o°\]F´úÊeZ´A1W´ï–Ωπ~c{°7™àÓÊ⁄Cà’∫∏FAÑ≠I4. .Û„ÿ_>Ô√U∫À¿¡‘ﬁpÁé2L∂ Rôê©Ôòa'õG7ïÆñ¥ﬂˇÿÉÙ_Öh•ù£·≠Z^Ok-m]l∆É¿˜i4øœMN‘µ g˙•€ó2QeuGêo`zÎ]Ì·ƒ/ˇÑ€'Ê›“Ki_;fñô;Û%î£5Ü®°‡l˚ÄüΩzC≥5¸ﬁQüYsO5"ok6üåªòóXV#fSzÎX?Ø›”ú®©ä ß›”ÆûÉNËCT°ßSÙ^z>x8jºEáL{Yzô^§‹éVNPŒ#:jÑ.ïãõ‚ñ∂ÕB´ç˙?ﬁ¡Ã,‘3OÎ+∫ï®.n'*NKµP⁄ºm√Ô`ﬁ∏¿Ÿ∂c·∆Î"Ïbv‰áœw™r´:¥^¥M }ò$+Ø€`%f¨™˛3∏¿$H®˛Üq6Cª€kZöy4Qy1IsPo†ßUI'Ì¨˜æKçì§π…∑q”Xı…+ö_!Èú<ŒêoÚK⁄b„µ*Ç´ô·Îˇ >¬}
+endstream
+endobj
+12 0 obj
+<<
+/Filter /FlateDecode
+/Length 69
+>>
+stream
+xú„*‰26µ‘3µ00V0µ4‘31725S0¥0◊36254W04‘≥0474Q(JÂ ‡2T ¡ w£(]¡â+ê ÃKq
+endstream
+endobj
+13 0 obj
+<<
+/Filter /FlateDecode
+/Length 140
+>>
+stream
+x⁄-ã1
+BAD˚=ENÕ&õ…~A;e;±í]-¥–¬Û?í&ÛÊMz•mKô8.ìÇ'©¨d≥NÏb‘ûiuÔè˘T©ç≈c:Ìˇœ˚FÁu)öµÿ(ääåáE∫b¿•C]¬R√a,¸Á†DrÃ%vø≠¬Ç∫ó`s4*≥ÙÕ•“Æ•c˙äË'¨
+endstream
+endobj
+14 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+>>
+endobj
+15 0 obj
+<<
+/Type /Page
+/Contents 16 0 R
+/Resources <<
+/Font 17 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/MediaBox [ 0 0 841.8898 595.2756 ]
+/Rotate 0
+/Parent 2 0 R
+>>
+endobj
+16 0 obj
+<<
+/Length 8049
+>>
+stream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+1 0 0 1 40.01575 538.9291 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 18 Tf
+22 TL
+190.3901 0 Td
+(Stage 2 v2\0562 \055 KPI and Data Audit Addendum) Tj
+T*
+-190.3901 0 Td
+ET
+Q
+Q
+q
+1 0 0 1 40.01575 508.9291 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 14 Tm
+/F1 10 Tf
+12 TL
+-0.113416 Tw
+(Baseline candidate\072 Stage 1 v3\0561\054 dated 6 December 2026\056 Team\057supervisor approval remains pending\056 This addendum supersedes incomplete v2\0561 KPI summaries\073 it does) Tj
+T*
+0 Tw
+(not alter the warehouse database\054 schema\054 or ETL\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 40.01575 500.4252 cm
+Q
+q
+1 0 0 1 41.10236 260.4252 cm
+q
+0.090196 0.196078 0.301961 rg
+n
+0 240 759.685 -17 re
+f*
+1 1 1 rg
+n
+0 223 759.685 -17 re
+f*
+0.972549 0.980392 0.988235 rg
+n
+0 206 759.685 -17 re
+f*
+1 1 1 rg
+n
+0 189 759.685 -26 re
+f*
+0.972549 0.980392 0.988235 rg
+n
+0 163 759.685 -26 re
+f*
+1 1 1 rg
+n
+0 137 759.685 -17 re
+f*
+0.972549 0.980392 0.988235 rg
+n
+0 120 759.685 -17 re
+f*
+1 1 1 rg
+n
+0 103 759.685 -17 re
+f*
+0.972549 0.980392 0.988235 rg
+n
+0 86 759.685 -17 re
+f*
+1 1 1 rg
+n
+0 69 759.685 -26 re
+f*
+0.972549 0.980392 0.988235 rg
+n
+0 43 759.685 -17 re
+f*
+1 1 1 rg
+n
+0 26 759.685 -26 re
+f*
+1 1 1 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 6 227 cm
+q
+1 1 1 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F2 7.4 Tf
+9 TL
+(KPI) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 82.53543 227 cm
+q
+1 1 1 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F2 7.4 Tf
+9 TL
+(Definition \057 denominator \057 scope) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 575.7638 227 cm
+q
+1 1 1 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F2 7.4 Tf
+9 TL
+(Baseline) Tj
+T*
+ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 210 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F2 7.4 Tf
+9 TL
+(K1) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 82.53543 210 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F1 7.4 Tf
+9 TL
+(Net merchandise revenue\072 signed LineTotal for in\055window merchandise Valid Sale and Cancellation lines\073 includes Unidentified revenue\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 575.7638 210 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F1 7.4 Tf
+9 TL
+(GBP 9\054330\054918\05660) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 193 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F2 7.4 Tf
+9 TL
+(K2) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 82.53543 193 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F1 7.4 Tf
+9 TL
+(Distinct in\055window C\055prefixed merchandise cancellation invoices \057 distinct in\055window valid merchandise sales invoices\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 575.7638 193 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F1 7.4 Tf
+9 TL
+(3\054285 \057 18\054957 \075 17\05633\045) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 176 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F2 7.4 Tf
+9 TL
+(K3 all\055lines) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 82.53543 167 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 10.6 Tm
+/F1 7.4 Tf
+9 TL
+(Absolute in\055window Cancellation value across all product codes \057 gross in\055window Valid Sale value across all product codes\056 Exclude Adjustment) Tj
+T*
+(rows\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 575.7638 176 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F1 7.4 Tf
+9 TL
+(6\05689\045) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 150 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F2 7.4 Tf
+9 TL
+(K3 merchandise) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 82.53543 141 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 10.6 Tm
+/F1 7.4 Tf
+9 TL
+(Absolute merchandise cancellation value \057 gross valid merchandise sales value\073 ex\055bulk removes Is\137Bulk\137Pair \075 1 from both numerator and) Tj
+T*
+(denominator\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 575.7638 150 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F1 7.4 Tf
+9 TL
+(3\05613\045\073 2\05635\045 ex\055bulk) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 124 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F2 7.4 Tf
+9 TL
+(K4 AOV) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 82.53543 124 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F1 7.4 Tf
+9 TL
+(Gross valid merchandise sales revenue \057 distinct valid merchandise sales invoices\054 in\055window\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 575.7638 124 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F1 7.4 Tf
+9 TL
+(GBP 508\05614\073 GBP 504\05609 ex\055bulk) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 107 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F2 7.4 Tf
+9 TL
+(K5) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 82.53543 107 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F1 7.4 Tf
+9 TL
+(Registered customers with \076\0752 in\055window valid merchandise invoices \057 registered customers with \076\0751 such invoice\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 575.7638 107 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F1 7.4 Tf
+9 TL
+(2\054742 \057 4\054293 \075 63\05687\045) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 90 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F2 7.4 Tf
+9 TL
+(K6) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 82.53543 90 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F1 7.4 Tf
+9 TL
+(Median\054 P95\054 P99 of in\055window net merchandise spend for the 4\054293 registered customers with \076\0751 valid merchandise invoice\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 575.7638 90 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F1 7.4 Tf
+9 TL
+(GBP 632\05604 \057 5\054536\05646 \057 16\054668\05693) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 73 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F2 7.4 Tf
+9 TL
+(K7) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 82.53543 73 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F1 7.4 Tf
+9 TL
+(Dec\055Aug active registered customers with no valid merchandise purchase in Sep\055Nov \057 all Dec\055Aug active registered customers\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 575.7638 73 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F1 7.4 Tf
+9 TL
+(1\054448 \057 3\054314 \075 43\05669\045) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 56 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F2 7.4 Tf
+9 TL
+(K8) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 82.53543 47 cm
+q
+BT
+1 0 0 1 0 10.6 Tm
+9 TL
+/F1 7.4 Tf
+0 0 0 rg
+(Distinct merchandise SKUs per valid merchandise invoice\056 Shares use all 18\054957 valid in\055window merchandise invoices\072 \074) Tj
+(\0755 SKUs \075 4\054168) Tj
+T*
+(invoices\073 single SKU \075 1\054442 invoices\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 575.7638 56 cm
+q
+BT
+1 0 0 1 0 1.6 Tm
+9 TL
+/F1 7.4 Tf
+0 0 0 rg
+(Mean 26\073 median 15\073 \074) Tj
+(\0755\072 21\05699\045\073 single\072 7\05661\045) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 30 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F2 7.4 Tf
+9 TL
+(K9) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 82.53543 30 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F1 7.4 Tf
+9 TL
+(International in\055window net merchandise revenue \057 eligible in\055window net merchandise revenue excluding Unspecified\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 575.7638 30 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F1 7.4 Tf
+9 TL
+(15\05647\045) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 13 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F2 7.4 Tf
+9 TL
+(K10) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 82.53543 13 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 1.6 Tm
+/F1 7.4 Tf
+9 TL
+(Top\0551\057top\0553 registered\055customer country K1 \057 total country K1\073 Unidentified revenue stays in the denominator and ID coverage is disclosed\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 575.7638 4 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 10.6 Tm
+/F1 7.4 Tf
+9 TL
+(NL 98\0563\045\073 AU 90\0563\045\073 EIRE top\0553 95\0561\045\073 DE 7\0564\045\073) Tj
+T*
+(FR 10\0566\045) Tj
+T*
+ET
+Q
+Q
+q
+1 J
+1 j
+0.796078 0.835294 0.882353 RG
+0.35 w
+n
+0 240 m
+759.685 240 l
+S
+n
+0 0 m
+759.685 0 l
+S
+n
+0 0 m
+0 240 l
+S
+n
+759.685 0 m
+759.685 240 l
+S
+n
+0 223 m
+759.685 223 l
+S
+n
+0 206 m
+759.685 206 l
+S
+n
+0 189 m
+759.685 189 l
+S
+n
+0 163 m
+759.685 163 l
+S
+n
+0 137 m
+759.685 137 l
+S
+n
+0 120 m
+759.685 120 l
+S
+n
+0 103 m
+759.685 103 l
+S
+n
+0 86 m
+759.685 86 l
+S
+n
+0 69 m
+759.685 69 l
+S
+n
+0 43 m
+759.685 43 l
+S
+n
+0 26 m
+759.685 26 l
+S
+n
+76.53543 0 m
+76.53543 240 l
+S
+n
+569.7638 0 m
+569.7638 240 l
+S
+Q
+Q
+Q
+q
+1 0 0 1 40.01575 251.9213 cm
+Q
+q
+1 0 0 1 40.01575 225.9213 cm
+q
+BT
+1 0 0 1 0 12 Tm
+10 TL
+/F2 8 Tf
+0 0 0 rg
+(Zero\055price reconciliation\056) Tj
+/F1 8 Tf
+( There are 2\054510 UnitPrice\0750 rows\072 2\054492 merchandise\056 Across all zero\055price rows\054 1\054174 have positive quantities \0501\054156 merchandise and 18 non\055merchandise\051\056 The Stage 2 merchandise) Tj
+T*
+(audit contains the 1\054156 merchandise candidates\056 They remain Adjustment rows and are excluded from valid\055sale baskets unless a separate rule is approved\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 40.01575 220.252 cm
+Q
+q
+1 0 0 1 40.01575 194.252 cm
+q
+BT
+1 0 0 1 0 12 Tm
+10 TL
+/F2 8 Tf
+0 0 0 rg
+(Warehouse status\056) Tj
+/F1 8 Tf
+( Stage 2 v2\0561 data\054 SQLite Star Schema\054 ETL\054 and existing KPI values remain unchanged\056 Stage 1 approval\057sign\055off is not recorded by this addendum\056 The phase change log records the) Tj
+T*
+(documentation and reconciliation updates\056) Tj
+T*
+ET
+Q
+Q
+
+endstream
+endobj
+17 0 obj
+<<
+/F1 6 0 R
+/F2 7 0 R
+>>
+endobj
+18 0 obj
+<<
+/Author (\050anonymous\051)
+/CreationDate (D\07220261206151227\05302\04700\047)
+/Creator (\050unspecified\051)
+/Keywords null
+/ModDate (D\07220261206151227\05302\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (\050anonymous\051 \055 v2\0562 reconciliation addendum)
+/Trapped null
+>>
+endobj
+19 0 obj
+<<
+/Length 7448
+>>
+stream
+q
+q
+1 0 0 1 48.51969 778.2047 cm
+0.090196 0.196078 0.301961 rg
+BT
+/F2 11.5 Tf
+0 6.5 TD
+(2\056 Star Schema Tables Delivered) Tj
+ET
+Q
+q
+Q
+q
+1 0 0 1 42.51969 588.2047 cm
+0.090196 0.196078 0.301961 rg
+0 186 510.2362 -18 re
+f*
+1 1 1 rg
+0 168 510.2362 -38 re
+f*
+0.972549 0.980392 0.988235 rg
+0 130 510.2362 -28 re
+f*
+1 1 1 rg
+0 102 510.2362 -18 re
+f*
+0.972549 0.980392 0.988235 rg
+0 84 510.2362 -28 re
+f*
+1 1 1 rg
+0 56 510.2362 -28 re
+f*
+0.972549 0.980392 0.988235 rg
+0 28 510.2362 -28 re
+f*
+q
+1 0 0 1 6 172 cm
+1 1 1 rg
+BT
+/F2 7.8 Tf
+0 2.2 TD
+(Table \057 File) Tj
+ET
+Q
+q
+1 1 1 rg
+Q
+q
+1 0 0 1 108.0472 172 cm
+1 1 1 rg
+BT
+/F2 7.8 Tf
+0 2.2 TD
+(Rows) Tj
+ET
+Q
+q
+1 1 1 rg
+Q
+q
+1 0 0 1 164.7402 172 cm
+1 1 1 rg
+BT
+/F2 7.8 Tf
+0 2.2 TD
+(Primary Role \046 Key Columns) Tj
+ET
+Q
+q
+1 1 1 rg
+Q
+q
+1 0 0 1 6 154 cm
+0.117647 0.160784 0.231373 rg
+BT
+/F2 7.8 Tf
+0 2.2 TD
+(Fact\137Sales) Tj
+ET
+Q
+q
+0 0 0 rg
+Q
+q
+1 0 0 1 108.0472 154 cm
+0.117647 0.160784 0.231373 rg
+BT
+/F1 7.8 Tf
+0 2.2 TD
+(536\054641) Tj
+ET
+Q
+q
+0 0 0 rg
+Q
+q
+1 0 0 1 164.7402 134 cm
+0.117647 0.160784 0.231373 rg
+BT
+/F1 7.8 Tf
+0 22.2 TD
+(Invoice\055line grain\056 SalesKey \050PK\051\054 DateKey\054 CustomerKey\054 ProductKey\054 CountryKey\054 InvoiceNo\054) Tj
+0 -10 TD
+(InvoiceTimestamp\054 HourOfDay\054 Quantity\054 UnitPrice\054 LineTotal\054 TransactionType\054 Is\137Merchandise\054) Tj
+T*
+(Is\137In\137Window\054 Is\137Bulk\137Pair\056) Tj
+ET
+Q
+q
+0 0 0 rg
+Q
+q
+1 0 0 1 6 116 cm
+0.117647 0.160784 0.231373 rg
+BT
+/F2 7.8 Tf
+0 2.2 TD
+(Dim\137Date) Tj
+ET
+Q
+q
+0 0 0 rg
+Q
+q
+1 0 0 1 108.0472 116 cm
+0.117647 0.160784 0.231373 rg
+BT
+/F1 7.8 Tf
+0 2.2 TD
+(305) Tj
+ET
+Q
+q
+0 0 0 rg
+Q
+q
+1 0 0 1 164.7402 106 cm
+0.117647 0.160784 0.231373 rg
+BT
+/F1 7.8 Tf
+0 12.2 TD
+(DateKey \050YYYYMMDD\051\054 FullDate\054 Year\054 Quarter\054 MonthNumber\054 MonthName\054 YearMonth\054) Tj
+0 -10 TD
+(DayOfMonth\054 DayName\054 IsWeekend\054 Season \050D7\051\054 CohortPeriod \050D8\051\056) Tj
+ET
+Q
+q
+0 0 0 rg
+Q
+q
+1 0 0 1 6 88 cm
+0.117647 0.160784 0.231373 rg
+BT
+/F2 7.8 Tf
+0 2.2 TD
+(Dim\137Customer) Tj
+ET
+Q
+q
+0 0 0 rg
+Q
+q
+1 0 0 1 108.0472 88 cm
+0.117647 0.160784 0.231373 rg
+BT
+/F1 7.8 Tf
+0 2.2 TD
+(4\054373) Tj
+ET
+Q
+q
+0 0 0 rg
+Q
+q
+1 0 0 1 164.7402 88 cm
+0.117647 0.160784 0.231373 rg
+BT
+/F1 7.8 Tf
+0 2.2 TD
+(CustomerKey \050\0551 \075 Unidentified\073 1\056\0564\054372 \075 Registered\051\054 CustomerID\054 IdentificationStatus \050D5\051\056) Tj
+ET
+Q
+q
+0 0 0 rg
+Q
+q
+1 0 0 1 6 70 cm
+0.117647 0.160784 0.231373 rg
+BT
+/F2 7.8 Tf
+0 2.2 TD
+(Dim\137Product) Tj
+ET
+Q
+q
+0 0 0 rg
+Q
+q
+1 0 0 1 108.0472 70 cm
+0.117647 0.160784 0.231373 rg
+BT
+/F1 7.8 Tf
+0 2.2 TD
+(3\054958) Tj
+ET
+Q
+q
+0 0 0 rg
+Q
+q
+1 0 0 1 164.7402 60 cm
+0.117647 0.160784 0.231373 rg
+BT
+/F1 7.8 Tf
+0 12.2 TD
+(ProductKey\054 StockCode \050uppercase\055normalized from 4\054070 raw variants\051\054 modal Description\054) Tj
+0 -10 TD
+(ProductCategory \05015 merchandise categories \053 Non\055Merchandise \057 Fees\051\054 Is\137Merchandise\056) Tj
+ET
+Q
+q
+0 0 0 rg
+Q
+q
+1 0 0 1 6 42 cm
+0.117647 0.160784 0.231373 rg
+BT
+/F2 7.8 Tf
+0 2.2 TD
+(Dim\137Geography) Tj
+ET
+Q
+q
+0 0 0 rg
+Q
+q
+1 0 0 1 108.0472 42 cm
+0.117647 0.160784 0.231373 rg
+BT
+/F1 7.8 Tf
+0 2.2 TD
+(38) Tj
+ET
+Q
+q
+0 0 0 rg
+Q
+q
+1 0 0 1 164.7402 32 cm
+0.117647 0.160784 0.231373 rg
+BT
+/F1 7.8 Tf
+0 12.2 TD
+(CountryKey\054 Country\054 Region\054 Continent\054 MarketScope \050Domestic \050UK\051 \057 International \057) Tj
+0 -10 TD
+(Unspecified\051\056) Tj
+ET
+Q
+q
+0 0 0 rg
+Q
+q
+1 0 0 1 6 14 cm
+0.117647 0.160784 0.231373 rg
+BT
+/F2 7.8 Tf
+0 2.2 TD
+(Audit \046 DDL Files) Tj
+ET
+Q
+q
+0 0 0 rg
+Q
+q
+1 0 0 1 108.0472 14 cm
+0.117647 0.160784 0.231373 rg
+BT
+/F1 7.8 Tf
+0 2.2 TD
+(5 files) Tj
+ET
+Q
+q
+0 0 0 rg
+Q
+q
+1 0 0 1 164.7402 4 cm
+0.117647 0.160784 0.231373 rg
+BT
+/F1 7.8 Tf
+0 12.2 TD
+(schema\137ddl\056sql\054 zero\137price\137merchandise\137a) Tj
+0 -10 TD
+(zero\137price\137product\137profile\056csv \050673 SKUs\051\054) Tj
+ET
+Q
+q
+0 0 0 rg
+Q
+q
+0.796078 0.835294 0.882353 RG
+1 J
+1 j
+0.35 w
+0 186 m
+510.2362 186 l
+S
+0 0 m
+510.2362 0 l
+S
+0 0 m
+0 186 l
+S
+510.2362 0 m
+510.2362 186 l
+S
+0 168 m
+510.2362 168 l
+S
+0 130 m
+510.2362 130 l
+S
+0 102 m
+510.2362 102 l
+S
+0 84 m
+510.2362 84 l
+S
+0 56 m
+510.2362 56 l
+S
+0 28 m
+510.2362 28 l
+S
+102.0472 0 m
+102.0472 186 l
+S
+158.7402 0 m
+158.7402 186 l
+S
+0 0 0 rg
+Q
+0 0 0 rg
+Q
+q
+Q
+q
+Q
+q
+1 0 0 1 48.51969 548.0315 cm
+0.090196 0.196078 0.301961 rg
+BT
+/F2 11.5 Tf
+0 6.5 TD
+(3\056 Verification Gates Passed \046 Stage 3\053 Query Rules) Tj
+ET
+Q
+q
+Q
+q
+1 0 0 1 48.51969 446.0315 cm
+0.117647 0.160784 0.231373 rg
+BT
+/F1 8.5 Tf
+0 87.5 TD
+(All three Section 11 Acceptance Gates passed 100\045 against Stage 1 v3\0560\072) Tj
+0 -12 TD
+<7f20> Tj
+/F2 8.5 Tf
+(Gate 1 \050Row Lineage\051\072) Tj
+/F1 8.5 Tf
+( 536\054641 warehouse rows\054 9\054251 \047C\047 rows\054 2\054510 zero\055price rows\054 2\054944 non\055merchandise rows\056) Tj
+T*
+<7f20> Tj
+/F2 8.5 Tf
+(Gate 2 \050KPIs K1\226K10\051\072) Tj
+/F1 8.5 Tf
+( K1 \075 \2439\054330\054918\05660 \174 K2 \075 17\05633\045 \0503\054285 \057 18\054957\051 \174 K3 \075 3\05613\045 \0502\05635\045 ex\055bulk\051 \174 K4 \075 \243508\05614 \050\243504\05609) Tj
+T*
+(ex\055bulk\051 \174 K5 \075 63\05687\045 \174 K6 \0504\054293 valid\055purchase buyers\051 \075 Med \243632\05604 \057 P95 \2435\054536\05646 \057 P99 \24316\054668\05693 \174 K7 \075 43\05669\045 \174 K8 \075) Tj
+T*
+(Mean 26\05600 \057 Med 15 SKUs \050) Tj
+/F3 8.5 Tf
+(\243) Tj
+/F1 8.5 Tf
+(5 SKUs 21\05699\045\054 1\055SKU 7\05661\045\051 \174 K9 \075 15\05647\045 \174 K10 \075 Netherlands top\0551 98\0563\045\054 Australia 90\0563\045\054) Tj
+T*
+(EIRE top\0553 95\0561\045\054 Germany top\0551 7\0564\045\054 France top\0551 10\0566\045 \050UK unid 17\05647\045\054 EIRE 4\05690\045\054 France 0\05639\045\051\056) Tj
+T*
+<7f20> Tj
+/F2 8.5 Tf
+(Gate 3 \050Zero\055Price Merchandise Audit\051\072) Tj
+/F1 8.5 Tf
+( 2\054492 zero\055price merchandise rows profiled \0501\054156 positive\055quantity promotional) Tj
+T*
+(candidates across 673 SKUs vs\056 1\054336 negative\055quantity write\055offs\051\056) Tj
+ET
+Q
+q
+Q
+q
+Q
+q
+1 0 0 1 48.51969 332.6929 cm
+0.117647 0.160784 0.231373 rg
+BT
+/F2 8.5 Tf
+0 87.5 TD
+(Mandatory Filter Rules for Stage 3 \050OLAP\051 \046 Stage 4 \050EDA\051\072) Tj
+/F1 8.5 Tf
+0 -12 TD
+<7f20> Tj
+/F2 8.5 Tf
+(Standard Scope\072) Tj
+/F1 8.5 Tf
+( Always filter WHERE Is\137In\137Window \075 1 AND Is\137Merchandise \075 1) Tj
+(\056) Tj
+-0.018877 Tw
+T*
+<7f20> Tj
+/F2 8.5 Tf
+(Revenue \046 Orders\072) Tj
+/F1 8.5 Tf
+( Use TransactionType IN \050\047Valid Sale\047\054 \047Cancellation\047\051 for Net Revenue \050K1\051\073 use TransactionType \075 \047Valid Sale\047) Tj
+0 Tw
+T*
+(for Gross Sales\054 Order Counts \050K2\057K4\051\054 Repeat Rate \050K5\051\054 and Basket Size \050K8\051\056) Tj
+T*
+<7f20> Tj
+/F2 8.5 Tf
+(K6 Customer Eligibility\072) Tj
+/F1 8.5 Tf
+( Restrict to registered customers \050) Tj
+(CustomerKey \041\075 \0551) Tj
+(\051 with ) Tj
+/F3 8.5 Tf
+(\263) Tj
+/F1 8.5 Tf
+(1 Valid Sale invoice in\055window \0504\054293) Tj
+T*
+(buyers\051\056) Tj
+T*
+<7f20> Tj
+/F2 8.5 Tf
+(Sensitivity \046 Market Scope\072) Tj
+/F1 8.5 Tf
+( Add Is\137Bulk\137Pair \075 0 for ex\055bulk K3\057K4\073 exclude Unspecified from K9 denominator\073 retain) Tj
+T*
+(unidentified revenue in K10 country denominators while disclosing ID coverage\056) Tj
+ET
+Q
+q
+Q
+Q
+q
+359.5803 591.47256 187.32517 11.81714 re
+h
+1 1 1 RG
+1 1 1 rg
+B
+Q
+q
+BT
+1 0 0 1 360.2803 593.0725 Tm
+/helv 7.8 Tf
+0 0 0 RG
+0 0 0 rg
+[ (D14\137Change\137Log\056csv \05012 logged governance entries\051\056) ] TJ
+ET
+Q
+
+endstream
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000156 00000 n 
+0000000355 00000 n 
+0000009646 00000 n 
+0000009707 00000 n 
+0000009814 00000 n 
+0000009926 00000 n 
+0000010003 00000 n 
+0000010118 00000 n 
+0000010326 00000 n 
+0000012595 00000 n 
+0000012736 00000 n 
+0000012949 00000 n 
+0000013047 00000 n 
+0000013236 00000 n 
+0000021338 00000 n 
+0000021380 00000 n 
+0000021742 00000 n 
+trailer
+<<
+/Size 20
+/Root 1 0 R
+/Info 18 0 R
+/ID [ <5ede2adcfd21541faebbc3428eed896f> <fec0471d7c2745fffbf075fc05ef6db1> ]
+>>
+startxref
+29243
+%%EOF

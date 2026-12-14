@@ -1,0 +1,55 @@
+GIFT GALORE - STAGE 5
+ASSOCIATION RULE MINING - FINAL TECHNICAL SUMMARY
+====================================================================
+
+1. OBJECTIVE
+Discover products that frequently occur together within valid merchandise sales invoices.
+
+2. TRANSACTION DEFINITION
+One InvoiceNo represents one transaction.
+Each distinct StockCode represents one item.
+PairQuantity is not used as repeated basket-item count.
+Unidentified invoices remain included as independent transactions.
+
+3. TECHNIQUE AND JUSTIFICATION
+FP-Growth was selected because the invoice-item data form a sparse, high-dimensional transaction matrix (18,957 invoices, 3,796 distinct StockCodes, with approximately 0.685% matrix density).
+FP-Growth mines frequent itemsets using an FP-tree without explicitly generating candidate itemsets. This makes it suitable for the observed sparse transaction-basket structure.
+The selection is based on data structure and algorithm suitability. No head-to-head runtime benchmark against Apriori was conducted.
+Pairwise and three-item analyses were capped at maximum itemset lengths of 2 and 3 to focus on interpretable product pairs and small product combinations.
+Minimum support settings of 0.5%, 1.0%, and 1.5% were compared. 1.0% is the main reporting threshold; 0.5% is exploratory and 1.5% is a more conservative setting.
+Strict rules use confidence >= 0.50 and lift > 1.00. Strong rules use confidence >= 0.70 and lift > 5.00. These are project-defined screening thresholds, not universal statistical standards.
+A rule is classified as stable only if it appears and passes the applicable support-count, confidence, and lift thresholds in all four sensitivity populations.
+
+4. EVALUATION
+Pairwise strict stable rules at 1% support: 242
+Pairwise strong stable rules at 1% support: 56
+Three-item strict stable rules at 1% support: 532
+Three-item strong stable rules at 1% support: 156
+Strong stable 2-to-1 rules: 148
+Strong stable 2-to-1 rules with >= 10 pp incremental confidence: 100
+
+5. SENSITIVITY ANALYSIS
+Results were compared across four populations: all transactions, excluding the bulk invoice, excluding the largest basket, and excluding both.
+A rule was classified as stable only when it both appeared and passed the same evaluation thresholds in all four populations.
+
+6. INTERPRETATION
+Support measures how frequently the complete itemset occurs in transactions.
+Confidence measures the conditional occurrence of the consequent given the antecedent.
+Lift greater than one indicates positive co-occurrence relative to independent occurrence.
+Incremental confidence is a descriptive comparison between two-item and single-item antecedents.
+
+7. BUSINESS INTERPRETATION
+Matching party tableware: 81.84% confidence, 347 invoices, 29.72 lift. The cups and matching plates frequently co-occur.
+Matching red spotty paper cups and plates frequently occur in the same invoices. This is consistent with coordinated party-tableware purchases and may inform product grouping analysis.
+Seasonal Christmas decorations: 76.53% confidence, 362 invoices, 28.90 lift. The wooden star and heart designs frequently co-occur.
+Wooden Star and Wooden Heart Christmas decorations show strong invoice-level co-occurrence. This illustrates a complementary seasonal product pattern.
+Regency three-item combination: 90.56% confidence, 518 invoices, 17.48 lift.
+Invoices containing both Pink and Roses Regency teacups frequently also contain the Green Regency teacup. This indicates a three-product collection co-purchase pattern.
+These findings describe invoice-level co-occurrence and should not be interpreted as causal effects.
+The full set of 11 interpreted rules is listed in association_business_interpretations.csv; the three above are headline examples.
+
+8. LIMITATIONS
+Association rules describe co-occurrence and do not establish causality or prove promotional effectiveness.
+The dataset represents invoice-level valid merchandise sales, not necessarily all customer purchasing behaviour.
+Unidentified invoices cannot be linked to known customer profiles.
+Final business recommendations should be developed in Stage 7.

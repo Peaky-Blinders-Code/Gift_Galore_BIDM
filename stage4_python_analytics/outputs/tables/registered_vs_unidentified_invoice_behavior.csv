@@ -1,0 +1,3 @@
+﻿IdentificationStatus,ValidInvoices,MeanBasketSKUs,MeanValidUnitsPerInvoice,MeanGrossSalesGBPPerInvoice,CancellationInvoices,CancellationToValidInvoiceRatioPct
+Registered,17626,20.975547486667423,275.49948939067286,466.6401656643595,3247,18.421649835470326
+Unidentified,1331,92.55897821187078,295.1036814425244,1057.647513148009,38,2.8549962434259957

@@ -1,0 +1,3 @@
+﻿IdentificationStatus,DistinctCustomers,ValidInvoices,GrossRevenue_GBP,NetRevenue_GBP,GrossRevenueShare_Pct,NetRevenueShare_Pct,AOV_GBP,MeanBasketSKUs,MedianBasketSKUs
+Registered,4293.0,17626,8224999.56,7927324.91,85.39,84.96,466.64,20.98,15.0
+Unidentified,,1331,1407728.84,1403593.69,14.61,15.04,1057.65,92.56,38.0

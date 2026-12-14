@@ -1,0 +1,9 @@
+candidate,model_feature,source_column,transformation,reason
+A - Core RFM,RecencyDays,RecencyDays,Raw,Days since the last valid purchase.
+A - Core RFM,FrequencyInvoices_log1p,FrequencyInvoices,log1p(x),Core RFM frequency; right-skewed invoice count.
+A - Core RFM,MonetaryNetGBP_signed_log1p,MonetaryNetGBP,sign(x) * log1p(abs(x)),Core net spend; preserves negative and zero values.
+B - RFM + Behaviour,RecencyDays,RecencyDays,Raw,Days since the last valid purchase.
+B - RFM + Behaviour,FrequencyInvoices_log1p,FrequencyInvoices,log1p(x),Core RFM frequency; right-skewed invoice count.
+B - RFM + Behaviour,MonetaryNetGBP_signed_log1p,MonetaryNetGBP,sign(x) * log1p(abs(x)),Core net spend; preserves negative and zero values.
+B - RFM + Behaviour,CategoryBreadth,CategoryBreadth,Raw,Adds the breadth of merchandise categories purchased.
+B - RFM + Behaviour,MeanBasketSKUs_log1p,MeanBasketSKUs,log1p(x),Adds average basket-size behaviour; right-skewed.

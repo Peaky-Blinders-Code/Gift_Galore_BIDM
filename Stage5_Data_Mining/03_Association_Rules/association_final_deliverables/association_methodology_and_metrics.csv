@@ -1,0 +1,22 @@
+﻿component,definition
+Transaction,One InvoiceNo = one transaction.
+Product item,One distinct StockCode per invoice; quantity does not multiply item presence.
+Algorithm,FP-Growth.
+Pairwise maximum itemset length,2 products.
+Three-item maximum itemset length,3 products.
+Minimum Support,"0.5%, 1.0%, and 1.5%."
+Sensitivity populations,All invoices; excluding bulk; excluding largest basket; excluding both.
+Support,Transactions containing the complete itemset divided by total transactions.
+Confidence,Transactions containing antecedent and consequent divided by transactions containing antecedent.
+Lift,Confidence divided by consequent support. Lift > 1 indicates positive association.
+Leverage,Joint support minus the product of marginal supports.
+Conviction,Measure of directional association based on antecedent occurrence and confidence.
+Stability,"Rule must appear and pass the same support-count, confidence, and lift thresholds in all four populations."
+Incremental confidence,"P(C|A,B) minus max(P(C|A), P(C|B)); descriptive, not causal."
+Conditional pair enrichment,"P(B,C|A) divided by [P(B|A) * P(C|A)]."
+Technique selection rationale,FP-Growth was selected for sparse invoice-level transaction baskets to discover frequent itemsets without explicit candidate generation.
+Main reporting support,1.0% is the main reporting threshold; 0.5% is exploratory and 1.5% is conservative sensitivity.
+Strict rule threshold,"Confidence >= 0.50 and Lift > 1.00, with population-specific minimum support count."
+Strong rule threshold,"Confidence >= 0.70 and Lift > 5.00, with population-specific minimum support count."
+Threshold status,"Strict and Strong are project-defined screening criteria, not universal standards."
+Stability evaluation scope,Sensitivity across four variants of the same observed transaction set; not independent out-of-sample validation.
