@@ -41,7 +41,7 @@
 
 ## 🔎 Overview
 
-**GiftLens** is a course project for *Business Intelligence & Data Mining (BIDM)*, Faculty of Commerce, Management Information Systems (MIS) Department.
+**Gift Galore** is a course project for *Business Intelligence & Data Mining (BIDM)*, Faculty of Commerce, Management Information Systems (MIS) Department.
 
 The case organisation, **Gift-Galore**, is a **fictional** UK-based online giftware retailer. The project uses the public **UCI Online Retail** transaction dataset as the data source and follows a seven-stage, governance-first pipeline:
 
